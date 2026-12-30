@@ -1,0 +1,8 @@
+{
+  "description": "EXAMPLE ONLY, not a recommendation: shows the format. A piano with unusually high bass inharmonicity (short scale, e.g. a small upright) might want a wider partial-fit tolerance and a stiffer smoothness weight.",
+  "example": true,
+  "overrides": {
+    "measurement.fit_b_max_residual_cents": {"value": 8.0, "reason": "example: bass strings of a small upright scatter more than 5 cents about the stiff-string model"},
+    "railsback.w_smooth": {"value": 0.02, "reason": "example: a larger curvature penalty keeps the curve smooth where octave equations are missing"}
+  }
+}

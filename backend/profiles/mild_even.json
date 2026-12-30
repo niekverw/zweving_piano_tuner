@@ -1,0 +1,10 @@
+{
+  "description": "Mild: least stretch, also for very stiff bass strings",
+  "kind": "stretch",
+  "variant_of": "mild",
+  "overrides": {
+    "modelled_b.pair_anchors": {"preset": "mild", "reason": "bass octaves match 4:2 from C2 down, fading to 2:1 at A3 and everywhere above: the least stretch, and for stiff bass strings about the bass Normal had until MB-12; only affects the Zweving curve"},
+    "modelled_b.double_octave_anchors": {"preset": "mild", "reason": "no double octave (4:1) in the treble, only 2:1; only affects the Zweving curve"},
+    "modelled_b.break_echo_smoothing": {"value": 1.0, "reason": "the step where the strings change is not repeated one and two octaves lower but spread over the keys around it, at the cost of slightly less exact octaves there; only affects the Zweving curve"}
+  }
+}

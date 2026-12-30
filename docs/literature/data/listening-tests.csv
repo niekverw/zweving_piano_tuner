@@ -1,0 +1,14 @@
+study,question,task,listeners,votes,unit,condition,score,low_95,high_95,interval
+Martin and Ward 1961,stretch or none,which of two is better tuned,16,1008,% of votes,"average stretch, against none (all items)",63.5,60.5,66.4,"ours: Wilson 95%, every vote independent (too narrow)"
+Martin and Ward 1961,stretch or none,which of two is better tuned,16,144,% of votes,"average stretch, against none (whole keyboard)",77.1,69.6,83.2,"ours: Wilson 95%, every vote independent (too narrow)"
+Martin and Ward 1961,stretch or none,which of two is better tuned,16,192,% of votes,"tuned by ear, against no stretch",75.0,68.4,80.6,"ours: Wilson 95%, every vote independent (too narrow)"
+Martin and Ward 1961,by ear or average,which of two is better tuned,16,816,% of votes,"tuned by ear, against average stretch",52.9,49.5,56.3,"ours: Wilson 95%, every vote independent (too narrow)"
+Shah and Välimäki 2020,which high octave,rating of single octaves,16,256,score 0 to 100,2:1 match,75.0,72.5,77.5,published 95% interval
+Shah and Välimäki 2020,which high octave,rating of single octaves,16,256,score 0 to 100,professional tuner,68.7,66.3,71.2,published 95% interval
+Shah and Välimäki 2020,which high octave,rating of single octaves,16,256,score 0 to 100,between 2:1 and 4:2,65.9,63.3,68.4,published 95% interval
+Shah and Välimäki 2020,which high octave,rating of single octaves,16,256,score 0 to 100,4:2 match,61.6,58.7,64.4,published 95% interval
+Shah and Välimäki 2020,which high octave,rating of single octaves,16,256,score 0 to 100,6:3 match (meant to be worst),39.2,36.1,42.3,published 95% interval
+Szwajcowski and Pilch 2020,which tuning to play on,rating while playing,7,7,score 0 to 100,no stretch,70.7,50.5,90.9,ours: t interval from the 7 published scores
+Szwajcowski and Pilch 2020,which tuning to play on,rating while playing,7,7,score 0 to 100,professional tuner,65.9,43.0,88.7,ours: t interval from the 7 published scores
+Szwajcowski and Pilch 2020,which tuning to play on,rating while playing,7,7,score 0 to 100,autocorrelation,62.3,45.4,79.2,ours: t interval from the 7 published scores
+Szwajcowski and Pilch 2020,which tuning to play on,rating while playing,7,7,score 0 to 100,lowest entropy,25.4,3.3,47.6,ours: t interval from the 7 published scores

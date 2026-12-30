@@ -1,0 +1,232 @@
+{
+ "modelled_b": {
+  "weight_high": 1.0,
+  "weight_low": 0.3,
+  "weight_unknown": 0.5,
+  "huber_k": 1.345,
+  "min_scale_ln": 0.08,
+  "prior_from_midi": 84,
+  "prior_to_midi": 108,
+  "prior_weight": 2.0,
+  "break_enabled": true,
+  "break_min_midi": 30,
+  "break_max_midi": 60,
+  "break_min_gain": 0.25,
+  "break_min_step_ln": 0.48,
+  "break_echo_smoothing": 0.0,
+  "min_notes": 8,
+  "min_bass_notes": 3,
+  "bass_reach_keys": 3,
+  "anomaly_k": 3.0,
+  "stretch": 1.0,
+  "pair_anchors": [
+   [
+    36.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    57.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    69.0,
+    0.7,
+    0.3,
+    0.0,
+    0.0
+   ],
+   [
+    84.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "double_octave_anchors": [
+   [
+    84.0,
+    0.0
+   ],
+   [
+    96.0,
+    0.5
+   ]
+  ]
+ },
+ "sources": {
+  "weight_high": "our choice, MB-02",
+  "weight_low": "our choice, MB-02",
+  "weight_unknown": "our choice, MB-02",
+  "huber_k": "Huber 1964 (the usual constant, 95% efficiency)",
+  "min_scale_ln": "our choice, MB-02",
+  "prior_from_midi": "our choice, MB-03",
+  "prior_to_midi": "our choice, MB-03",
+  "prior_weight": "our choice, MB-03",
+  "break_enabled": "our choice, MB-04",
+  "break_min_midi": "our choice, MB-04",
+  "break_max_midi": "our choice, MB-04",
+  "break_min_gain": "our choice, MB-04",
+  "break_min_step_ln": "our choice, MB-09",
+  "break_echo_smoothing": "our choice, MB-08",
+  "min_notes": "our choice, MB-11",
+  "min_bass_notes": "our choice, MB-11",
+  "bass_reach_keys": "our choice, MB-11",
+  "anomaly_k": "our choice, MB-02",
+  "stretch": "our choice, MB-05",
+  "pair_anchors": "bass (6:3 from C2 down, 4:2 at A3): our choice, MB-12, after recorded tunings; A3 and A4: the start curve of the Entropy Piano Tuner (Hinrichsen and Wick, entropyminimizer.cpp); 2:1 from C6: our choice, MB-05",
+  "double_octave_anchors": "the balance is our choice, MB-06; 2:1 alone is supported by Shah and Valimaki 2020"
+ },
+ "tuning": {
+  "b_min_abs": 1e-06,
+  "b_max_abs": 0.05,
+  "b_low_factor": 30.0,
+  "b_agree_ratio": 1.5,
+  "b_neighbour_check": true,
+  "b_neighbour_keys": 6,
+  "b_neighbour_keys_max": 12,
+  "b_neighbour_min": 3,
+  "b_neighbour_factor": 2.0,
+  "exclude_doubtful": true
+ },
+ "measurement": {
+  "onset_skip_ms": 80.0,
+  "analysis_window_s": 2.0,
+  "window_s": 1.0,
+  "window_hop_s": 0.25,
+  "partials_min": 6,
+  "partials_max": 30,
+  "partials_ceiling_hz": 4000.0,
+  "pfd_fit_agreement_ratio": 2.0,
+  "pfd_min_partials": 4,
+  "pfd_max_residual_cents": 10.0,
+  "fit_b_min_partials": 4,
+  "fit_b_high_confidence_partials": 6,
+  "fit_b_max_residual_cents": 5.0,
+  "b_prior_midi60": 0.000347,
+  "b_prior_octave_factor": 2.8284271247461903,
+  "treble_midi": 76,
+  "b_range_factor": 3.0
+ },
+ "presets": {
+  "mild": {
+   "pair_anchors": [
+    [
+     36.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     57.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "double_octave_anchors": [
+    [
+     84.0,
+     0.0
+    ]
+   ]
+  },
+  "default": {
+   "pair_anchors": [
+    [
+     36.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     57.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     69.0,
+     0.7,
+     0.3,
+     0.0,
+     0.0
+    ],
+    [
+     84.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "double_octave_anchors": [
+    [
+     84.0,
+     0.0
+    ],
+    [
+     96.0,
+     0.5
+    ]
+   ]
+  },
+  "wide": {
+   "pair_anchors": [
+    [
+     36.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     57.0,
+     0.0,
+     0.7,
+     0.3,
+     0.0
+    ],
+    [
+     69.0,
+     0.7,
+     0.3,
+     0.0,
+     0.0
+    ],
+    [
+     84.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "double_octave_anchors": [
+    [
+     84.0,
+     0.0
+    ],
+    [
+     96.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "examples": {
+  "code": "from zweving_curve import PRESETS, zweving_curve\nstiffness = {33: 1.17e-04, 39: 1.19e-04, 45: 1.24e-04, 51: 1.40e-04, 57: 2.30e-04,\n             63: 4.28e-04, 69: 7.74e-04, 75: 1.18e-03, 81: 1.93e-03, 87: 3.71e-03}\ncurve = zweving_curve(stiffness, settings=PRESETS[\"normal\"])\nprint(([round(curve.cents[key], 1) for key in (33, 69, 105)], round(curve.first_partial_cents(105), 1)))\n",
+  "answer": "([-5.3, 0.0, 11.1], 26.7)\n",
+  "download": "piano = json.load(open(\"piano.json\"))\nrun = next(c for c in piano[\"curves\"] if c[\"algorithm\"] == \"modelled_b\" and c[\"profile\"] == \"default\")\nstiffness = {int(key): note[\"B\"] for key, note in run[\"notes\"].items()}\nlabel = {n[\"midi_note\"]: n[\"analysis\"][\"algorithm_B\"] for n in piano[\"notes\"] if n[\"analysis\"] and n[\"analysis\"][\"B\"]}\nconfidence = {key: \"low\" if text.startswith(\"partial_fit_low\") else \"high\" for key, text in label.items()}\ncurve = zweving_curve(stiffness, confidence)\n"
+ }
+}

@@ -1,0 +1,11 @@
+<!-- The source of the app icons: the Z of Zweving, two straight strings and between them a diagonal that swells and fades
+     like a beat. Full bleed, because iOS and Android round or cut the corners themselves, and the mark stays inside the
+     middle 80 % (the safe zone of a maskable icon).
+     Make the PNGs again after a change, from this folder (convert drops the alpha channel, which iOS doesn't want):
+       rsvg-convert -w 180 -h 180 icon.svg | convert png:- -strip PNG24:apple-touch-icon.png
+       rsvg-convert -w 192 -h 192 icon.svg | convert png:- -strip PNG24:icon-192.png
+       rsvg-convert -w 512 -h 512 icon.svg | convert png:- -strip PNG24:icon-512.png -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#2035bb"/>
+  <path fill="#fff" d="M116 116H396V158A291.67 291.67 0 0 1 180 354H396V396H116V354A291.67 291.67 0 0 1 332 158H116Z"/>
+</svg>

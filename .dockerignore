@@ -1,0 +1,35 @@
+# Allowlist: everything is left out unless named here, so .env, recordings (backend/storage), data/, .git,
+# venv, node_modules and generated files can never enter an image.
+*
+
+!docker/nginx.conf
+!docker/headers.conf
+!docker/door.conf
+!docker/csp.mjs
+
+!backend/requirements.lock
+!backend/app/**/*.py
+!backend/engine/**/*.py
+!backend/profiles/*.json
+
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/index.html
+!frontend/public/*
+!frontend/vite.config.ts
+!frontend/vitest.config.ts
+!frontend/tsconfig.json
+!frontend/tsconfig.node.json
+!frontend/src/**/*.ts
+!frontend/src/**/*.tsx
+!frontend/src/**/*.css
+!frontend/src/**/*.json
+!frontend/src/assets/*.svg
+
+!shared/golden/*.json
+
+# the picture on the page /how-to-tune-a-piano (src/prerender.tsx)
+!docs/images/tune.png
+
+# the numbers of the page /piano-tuning-research/technical, and its downloads
+!docs/literature/data/*.csv

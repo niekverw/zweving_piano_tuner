@@ -1,0 +1,266 @@
+{
+ "default_profile": "default",
+ "default_settings_hash": "e56ed9d5b8d8",
+ "default_measurement_hash": "001d30d2308a",
+ "engine_version": "test",
+ "profiles": [
+  {
+   "name": "default",
+   "description": "Normal: between Mild and Wide",
+   "example": false,
+   "kind": "stretch",
+   "variant_of": null,
+   "overrides": [],
+   "settings_hash": "e56ed9d5b8d8",
+   "measurement_hash": "001d30d2308a"
+  },
+  {
+   "name": "even",
+   "description": "Normal: between Mild and Wide",
+   "example": false,
+   "kind": "stretch",
+   "variant_of": "default",
+   "overrides": [
+    {
+     "key": "modelled_b.break_echo_smoothing",
+     "value": 1.0,
+     "reason": "the step where the strings change is not repeated one and two octaves lower but spread over the keys around it, at the cost of slightly less exact octaves there; only affects the Zweving curve"
+    }
+   ],
+   "settings_hash": "232fc5260772",
+   "measurement_hash": "001d30d2308a"
+  },
+  {
+   "name": "example_high_bass_B",
+   "description": "EXAMPLE ONLY, not a recommendation: shows the format. A piano with unusually high bass inharmonicity (short scale, e.g. a small upright) might want a wider partial-fit tolerance and a stiffer smoothness weight.",
+   "example": true,
+   "kind": null,
+   "variant_of": null,
+   "overrides": [
+    {
+     "key": "measurement.fit_b_max_residual_cents",
+     "value": 8.0,
+     "reason": "example: bass strings of a small upright scatter more than 5 cents about the stiff-string model"
+    },
+    {
+     "key": "railsback.w_smooth",
+     "value": 0.02,
+     "reason": "example: a larger curvature penalty keeps the curve smooth where octave equations are missing"
+    }
+   ],
+   "settings_hash": "45e1c6b9361a",
+   "measurement_hash": "3d6168385fe8"
+  },
+  {
+   "name": "mild",
+   "description": "Mild: least stretch, also for very stiff bass strings",
+   "example": false,
+   "kind": "stretch",
+   "variant_of": null,
+   "overrides": [
+    {
+     "key": "modelled_b.pair_anchors",
+     "value": [
+      [
+       36.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       57.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "reason": "bass octaves match 4:2 from C2 down, fading to 2:1 at A3 and everywhere above: the least stretch, and for stiff bass strings about the bass Normal had until MB-12; only affects the Zweving curve"
+    },
+    {
+     "key": "modelled_b.double_octave_anchors",
+     "value": [
+      [
+       84.0,
+       0.0
+      ]
+     ],
+     "reason": "no double octave (4:1) in the treble, only 2:1; only affects the Zweving curve"
+    }
+   ],
+   "settings_hash": "3a8461d06d5a",
+   "measurement_hash": "001d30d2308a"
+  },
+  {
+   "name": "mild_even",
+   "description": "Mild: least stretch, also for very stiff bass strings",
+   "example": false,
+   "kind": "stretch",
+   "variant_of": "mild",
+   "overrides": [
+    {
+     "key": "modelled_b.pair_anchors",
+     "value": [
+      [
+       36.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       57.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "reason": "bass octaves match 4:2 from C2 down, fading to 2:1 at A3 and everywhere above: the least stretch, and for stiff bass strings about the bass Normal had until MB-12; only affects the Zweving curve"
+    },
+    {
+     "key": "modelled_b.double_octave_anchors",
+     "value": [
+      [
+       84.0,
+       0.0
+      ]
+     ],
+     "reason": "no double octave (4:1) in the treble, only 2:1; only affects the Zweving curve"
+    },
+    {
+     "key": "modelled_b.break_echo_smoothing",
+     "value": 1.0,
+     "reason": "the step where the strings change is not repeated one and two octaves lower but spread over the keys around it, at the cost of slightly less exact octaves there; only affects the Zweving curve"
+    }
+   ],
+   "settings_hash": "a00281a1a47f",
+   "measurement_hash": "001d30d2308a"
+  },
+  {
+   "name": "wide",
+   "description": "Wide: most stretch in the bass and at the top, not for very stiff bass strings",
+   "example": false,
+   "kind": "stretch",
+   "variant_of": null,
+   "overrides": [
+    {
+     "key": "modelled_b.double_octave_anchors",
+     "value": [
+      [
+       84.0,
+       0.0
+      ],
+      [
+       96.0,
+       1.0
+      ]
+     ],
+     "reason": "treble follows the pure 4:1 double octave (full weight from C7) instead of the 50/50 blend with 2:1; only affects the Zweving curve"
+    },
+    {
+     "key": "modelled_b.pair_anchors",
+     "value": [
+      [
+       36.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       57.0,
+       0.0,
+       0.7,
+       0.3,
+       0.0
+      ],
+      [
+       69.0,
+       0.7,
+       0.3,
+       0.0,
+       0.0
+      ],
+      [
+       84.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "reason": "bass octaves match 8:4 from C2 down instead of 6:3 (closest to the recorded tunings of ordinary pianos, far too much for very stiff bass strings, MB-12), fading to 0.7 x 4:2 + 0.3 x 6:3 at A3; only affects the Zweving curve"
+    }
+   ],
+   "settings_hash": "0304e8dd7479",
+   "measurement_hash": "001d30d2308a"
+  },
+  {
+   "name": "wide_even",
+   "description": "Wide: most stretch in the bass and at the top, not for very stiff bass strings",
+   "example": false,
+   "kind": "stretch",
+   "variant_of": "wide",
+   "overrides": [
+    {
+     "key": "modelled_b.double_octave_anchors",
+     "value": [
+      [
+       84.0,
+       0.0
+      ],
+      [
+       96.0,
+       1.0
+      ]
+     ],
+     "reason": "treble follows the pure 4:1 double octave (full weight from C7) instead of the 50/50 blend with 2:1; only affects the Zweving curve"
+    },
+    {
+     "key": "modelled_b.pair_anchors",
+     "value": [
+      [
+       36.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       57.0,
+       0.0,
+       0.7,
+       0.3,
+       0.0
+      ],
+      [
+       69.0,
+       0.7,
+       0.3,
+       0.0,
+       0.0
+      ],
+      [
+       84.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "reason": "bass octaves match 8:4 from C2 down instead of 6:3 (closest to the recorded tunings of ordinary pianos, far too much for very stiff bass strings, MB-12), fading to 0.7 x 4:2 + 0.3 x 6:3 at A3; only affects the Zweving curve"
+    },
+    {
+     "key": "modelled_b.break_echo_smoothing",
+     "value": 1.0,
+     "reason": "the step where the strings change is not repeated one and two octaves lower but spread over the keys around it, at the cost of slightly less exact octaves there; only affects the Zweving curve"
+    }
+   ],
+   "settings_hash": "31f8f1f5660d",
+   "measurement_hash": "001d30d2308a"
+  }
+ ],
+ "invalid": {}
+}

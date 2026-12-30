@@ -1,0 +1,19 @@
+{
+  "_comment": "Which group each benchmark set belongs to.  First matching pattern wins (shell-style * allowed). 'calibration' sets are the ones you tune against; 'holdout' sets are only looked at to see whether a change generalises. Change this file when you add a piano.",
+  "default_group": "calibration",
+  "sets": {
+    "synth_*": "calibration",
+    "iowa": "holdout",
+    "iowa_*": "holdout",
+    "session_5_*": "holdout",
+    "session_*": "calibration"
+  },
+  "noise": {
+    "_comment": "A metric counts as better/worse only if it moved by more than this (absolute, by metric suffix).",
+    "_rate": 0.02,
+    "_c": 0.25,
+    "_rel": 0.05,
+    "_n": 1,
+    "default": 0.05
+  }
+}

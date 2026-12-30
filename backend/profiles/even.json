@@ -1,0 +1,8 @@
+{
+  "description": "Normal: between Mild and Wide",
+  "kind": "stretch",
+  "variant_of": "default",
+  "overrides": {
+    "modelled_b.break_echo_smoothing": {"value": 1.0, "reason": "the step where the strings change is not repeated one and two octaves lower but spread over the keys around it, at the cost of slightly less exact octaves there; only affects the Zweving curve"}
+  }
+}

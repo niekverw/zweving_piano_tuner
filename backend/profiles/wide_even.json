@@ -1,0 +1,10 @@
+{
+  "description": "Wide: most stretch in the bass and at the top, not for very stiff bass strings",
+  "kind": "stretch",
+  "variant_of": "wide",
+  "overrides": {
+    "modelled_b.double_octave_anchors": {"preset": "wide", "reason": "treble follows the pure 4:1 double octave (full weight from C7) instead of the 50/50 blend with 2:1; only affects the Zweving curve"},
+    "modelled_b.pair_anchors": {"preset": "wide", "reason": "bass octaves match 8:4 from C2 down instead of 6:3 (closest to the recorded tunings of ordinary pianos, far too much for very stiff bass strings, MB-12), fading to 0.7 x 4:2 + 0.3 x 6:3 at A3; only affects the Zweving curve"},
+    "modelled_b.break_echo_smoothing": {"value": 1.0, "reason": "the step where the strings change is not repeated one and two octaves lower but spread over the keys around it, at the cost of slightly less exact octaves there; only affects the Zweving curve"}
+  }
+}

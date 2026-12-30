@@ -1,0 +1,185 @@
+# The piano tuner in Docker.  Use ./run.sh (it makes the secrets and checks the database schema first).
+#
+# Reachable: only `door`, on 127.0.0.1, which passes everything on to `web`.  Open the app on 5180.  5183 is optional:
+# the same app for a Cloudflare tunnel, with a limit on requests (see docker/nginx.conf).  `web`, `backend` and `db` are
+# on networks without any way out: no host, LAN or internet.
+#
+# To serve the app at a public address, put PIANO_PUBLIC_ORIGIN=https://piano.example.com in a file `.env` beside this one
+# (Compose reads it; git ignores it).  Without it only pages on localhost can save.
+# The other PIANO_* variables exist to run a second, throwaway copy beside the real one (project name, ports, folders).
+name: pianotuner
+
+x-hardened: &hardened
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  restart: unless-stopped
+  logging: {driver: json-file, options: {max-size: 10m, max-file: "3"}}
+
+services:
+  db:
+    <<: *hardened
+    image: postgres:16.16@sha256:8c56a5f8982cf54400049fdfa1887ac6c3894f9a3c2e1c96646a69a7b9751084
+    user: "999:999"
+    environment:
+      POSTGRES_USER: pianotuner
+      POSTGRES_DB: pianotuner
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password   # read when the volume is new
+    volumes:
+      - db:/var/lib/postgresql/data
+      - type: bind
+        source: ${PIANO_SECRETS:-./secrets}/db_password
+        target: /run/secrets/db_password
+        read_only: true
+        bind: {create_host_path: false}
+    tmpfs:
+      - /tmp:size=64m
+      - /var/run/postgresql:size=8m,uid=999,gid=999
+    networks: [db]
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpus: 1
+    pids_limit: 100
+    healthcheck:
+      # over TCP: while a new volume is being filled, PostgreSQL only listens on its socket
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "pianotuner"]
+      interval: 10s
+      start_period: 60s
+      start_interval: 1s
+
+  backend:
+    <<: *hardened
+    image: ${PIANO_IMAGE:-pianotuner}-backend
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: backend
+      args:
+        ENGINE_VERSION: ${ENGINE_VERSION:-}
+    user: "1000:1000"
+    working_dir: /app/backend   # STORAGE_PATH and the wav paths in the database are relative to this
+    environment:
+      DB_PASSWORD_FILE: /run/secrets/db_password
+      PUBLIC_ORIGIN: ${PIANO_PUBLIC_ORIGIN:-}     # the public address, if there is one (https://piano.example.com)
+      # two analyses on two cores: the maths libraries must not start a thread per core of the machine
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      NUMBA_NUM_THREADS: "2"
+    volumes:
+      # The recordings, in place: the only thing this container can write.  Never create a missing folder.
+      - type: bind
+        source: ${PIANO_STORAGE:-./backend/storage}
+        target: /app/backend/storage
+        bind: {create_host_path: false}
+      - type: bind
+        source: ${PIANO_SECRETS:-./secrets}/db_password
+        target: /run/secrets/db_password
+        read_only: true
+        bind: {create_host_path: false}
+    tmpfs:
+      - /tmp:size=128m          # uploads in progress and the compiled code of librosa
+    networks: [app, db]
+    mem_limit: 2g
+    memswap_limit: 2g
+    cpus: 2
+    cpu_shares: 512             # gives way to other programs on the host when they want the processor
+    pids_limit: 200
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8012/api/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+      start_interval: 1s
+
+  web:
+    <<: *hardened
+    image: ${PIANO_IMAGE:-pianotuner}-web
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: web
+      args:
+        NODE_VERSION: ${NODE_VERSION:-set-by-run.sh}   # the content of .nvmrc
+    user: "1000:1000"
+    tmpfs:
+      - /tmp:size=200m          # nginx holds uploads here
+    networks: [app, inside]
+    mem_limit: 256m
+    memswap_limit: 256m
+    cpus: 0.5
+    pids_limit: 50
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:5180/"]
+      interval: 30s
+      start_period: 10s
+      start_interval: 1s
+
+  # The only container that can reach the host, and the only one that never looks at a request (docker/door.conf).
+  door:
+    <<: *hardened
+    image: ${PIANO_IMAGE:-pianotuner}-web       # built by the web service
+    pull_policy: never
+    command: ["nginx", "-c", "/etc/nginx/door.conf", "-g", "daemon off;"]
+    user: "1000:1000"
+    ports:
+      - "127.0.0.1:${PIANO_PORT:-5180}:5180"            # for the browser on this machine
+      - "127.0.0.1:${PIANO_PUBLIC_PORT:-5183}:5183"     # for a tunnel, if there is one
+    tmpfs:
+      - /tmp:size=1m
+    networks: [front, inside]
+    mem_limit: 64m
+    memswap_limit: 64m
+    cpus: 0.5
+    pids_limit: 20
+    depends_on:
+      web:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:5180/"]
+      interval: 30s
+      start_period: 10s
+      start_interval: 1s
+
+  # Tests and golden fixtures: no network, no secrets, no recordings; the source of the working tree, read-only.
+  tools:
+    profiles: [tools]
+    image: ${PIANO_IMAGE:-pianotuner}-backend   # built by the backend service
+    pull_policy: never
+    network_mode: none
+    user: "1000:1000"
+    working_dir: /app/backend
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - ./backend/app:/app/backend/app:ro
+      - ./backend/engine:/app/backend/engine:ro
+      - ./backend/evaluation:/app/backend/evaluation:ro
+      - ./backend/profiles:/app/backend/profiles:ro
+      - ./backend/tests:/app/backend/tests:ro
+      - ./backend/conftest.py:/app/backend/conftest.py:ro
+      - ./shared:/app/shared
+      - ./frontend/src:/app/frontend/src:ro       # generated files and texts with numbers in them, which the tests compare
+      - ./docs:/app/docs:ro                       # the same
+      - ./data:/app/data
+
+networks:
+  # internal + isolated: no route out, and the host has no address on the network, so its services are out of reach
+  db: &closed
+    internal: true
+    driver_opts:
+      com.docker.network.bridge.gateway_mode_ipv4: isolated
+  app: *closed
+  inside: *closed               # door to web
+  front:                        # only `door`: a published port needs an ordinary network.  No NAT to the outside.
+    driver_opts:
+      com.docker.network.bridge.enable_ip_masquerade: "false"
+
+volumes:
+  db:

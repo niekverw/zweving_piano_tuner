@@ -1,0 +1,711 @@
+@import "tailwindcss" source("./");
+@source "../index.html";
+
+/* hover: applies on touch screens too (a tap leaves the hover look), as the plain :hover rules below do. */
+@custom-variant hover (&:hover);
+
+/* ============================================================
+   DESIGN TOKENS: the one place values are defined ("Pin and string", docs/design/theme.md).
+   @theme makes the utilities and the CSS variables; `static` also emits the variables that no
+   utility uses. SVG and inline styles use var(--color-*); canvases read the same variables
+   (shared/usePalette.ts). src/theme.test.ts checks every colour pair in both themes.
+   ============================================================ */
+
+@theme static {
+  /* Type: one family, four weights (400 text, 500 controls, 600 headings, 700 what you read from the piano) */
+  --font-*: initial;
+  --font-sans: "Atkinson Hyperlegible Next Variable", "Atkinson Hyperlegible Next", Verdana, sans-serif;
+
+  --text-*: initial;
+  --text-xs: 13px;          /* marks inside drawings, kbd. The smallest size anywhere */
+  --text-xs--line-height: 18px;
+  --text-sm: 15px;          /* secondary text, tables, legends */
+  --text-sm--line-height: 20px;
+  --text-base: 16px;        /* text, buttons */
+  --text-base--line-height: 22px;
+  --text-lg: 18px;          /* scale numbers, main button, values in a table */
+  --text-lg--line-height: 24px;
+  --text-xl: 22px;          /* page and step headings */
+  --text-xl--line-height: 28px;
+  --text-2xl: 32px;         /* one live value next to its instrument; page title on Pianos */
+  --text-2xl--line-height: 40px;
+  --text-note: 66px;        /* the note in hand */
+  --text-note--line-height: 62px;
+  --text-verdict: 63px;     /* RAISE, IN TUNE, UNSTEADY: read from 1.5 m */
+  --text-verdict--line-height: 0.95;
+  --text-reading: 134px;    /* the cents: read from 1.5 m */
+  --text-reading--line-height: 104px;
+
+  /* Space: multiples of 4 */
+  --spacing: 4px;
+  --size-control: 40px;     /* drawn height of a control */
+  --size-target: 48px;      /* what a finger or mouse can hit */
+  --size-gutter: 32px;      /* page margin */
+  --size-gap: 28px;         /* between columns */
+  --size-field: 424px;      /* height of the field on Tune */
+  --size-note-field: 96px;  /* the selected note on Compare: one height for every note */
+  /* Title, chips and plot on Compare: what the header, the keyboard with its legend (174) and the selected note leave */
+  --size-compare: calc(100dvh - 174px - var(--size-note-field));
+
+  /* Lines */
+  --stroke-edge: 1.5px;     /* controls, thin curves */
+  --stroke-frame: 3px;      /* selected card, dashed field frame, focus */
+  --stroke-field: 5px;      /* solid field frame, drawn 4px inside the edge so it also shows on a white page */
+  --radius-*: initial;
+  --radius-key: 4px;
+  --radius-control: 10px;
+  --radius-card: 14px;
+
+  /* Motion */
+  --duration-field: 300ms;     /* cross-fade of the field; 0 with reduced motion */
+  --ease-field: ease-out;
+
+  --container-drawer: 380px;   /* w-drawer: the settings drawer */
+  --container-reading: 70ch;   /* max-w-reading: a longer explanation */
+
+  /* Colour outside the field: black and white line work */
+  --color-*: initial;
+  --color-page: #ffffff;
+  --color-ink: #15171c;          /* text, strokes, drawings, pressed controls, main button */
+  --color-on-ink: #ffffff;
+  --color-ink-soft: #545a66;     /* secondary text, muted drawings */
+  --color-line: #858b98;         /* table rules, control edges */
+  --color-grid: #7d8390;         /* dotted lines in drawings */
+  --color-curve: #737987;        /* curves other than the one Tune follows */
+  --color-wash: #e9ebef;         /* area under a line, hover */
+  --color-disabled: #6f7582;     /* text and dashed edge of a disabled control */
+  --color-logo: #2035bb;         /* the Z of the wordmark: the blue of the logo */
+
+  /* The field: the thing in hand. Its colour says what to do */
+  --color-field-act: #2035bb;    /* turn, play, choose: middle brightness */
+  --color-field-good: #1d7a4a;   /* in tune; recording passed: the brightest */
+  --color-field-wait: #1b1d23;   /* do not act on this reading: the darkest */
+  --color-on-field: #ffffff;
+  --color-on-field-soft: #ebedf7;
+  --color-on-field-line: #c8ceee;
+  --color-on-field-wash: rgb(255 255 255 / .17);  /* area under a line, hover */
+  --color-field-zone: rgb(0 0 0 / .3);            /* in-tune band of the meter: darker than the field, so white on it gains contrast */
+  --color-field-button: #ffffff; /* main button and current string */
+  --color-on-field-button: #15171c;
+
+  /* Keyboard */
+  --color-key-edge: #15171c;
+  --color-key-white: #ffffff;            /* no recording; not started */
+  --color-key-black: #24272e;
+  --color-key-passed-white: #35b872;
+  --color-key-passed-black: #1d8a50;
+  --color-key-doubtful-white: #e8503c;
+  --color-key-doubtful-black: #b83424;
+  --color-key-unmeasured-white: #a4a8b1;
+  --color-key-unmeasured-black: #737987;
+  --color-key-tuned-white: #4259e8;
+  --color-key-tuned-black: #8c9cff;
+  --color-key-mark: #ffffff;             /* patch behind the marks */
+  --color-key-on-mark: #15171c;
+}
+
+[data-theme="dark"] {
+  --color-page: #101114;
+  --color-ink: #dcdee3;
+  --color-on-ink: #101114;
+  --color-ink-soft: #a6aab3;
+  --color-line: #747984;
+  --color-grid: #747984;
+  --color-curve: #868b95;
+  --color-wash: #26282d;
+  --color-disabled: #868b95;
+  --color-logo: #8c9cf0;
+
+  --color-field-act: #2a3c96;
+  --color-field-good: #2c6c4a;
+  --color-field-wait: #1c1e24;
+  --color-on-field: #e6e8f0;
+  --color-on-field-soft: #dadeea;
+  --color-on-field-line: #b9c0de;
+  --color-on-field-wash: rgb(230 232 240 / .13);
+  --color-field-button: #cfd3e2;
+  --color-on-field-button: #101114;
+
+  --color-key-edge: #101114;
+  --color-key-white: #b4b7be;
+  --color-key-black: #2c2f36;
+  --color-key-passed-white: #2b9a5f;
+  --color-key-passed-black: #1b6e41;
+  --color-key-doubtful-white: #da4b38;
+  --color-key-doubtful-black: #a32f20;
+  --color-key-unmeasured-white: #868b95;
+  --color-key-unmeasured-black: #62666f;
+  --color-key-tuned-white: #3f56cc;
+  --color-key-tuned-black: #8c9cf0;
+  --color-key-mark: #dcdee3;
+  --color-key-on-mark: #101114;
+}
+
+:root { color-scheme: light; }
+[data-theme="dark"] { color-scheme: dark; }
+
+@media (max-width: 1360px) {
+  :root { --size-gutter: 20px; --size-gap: 20px; --text-verdict: 55px; --text-reading: 116px; --size-note-field: 112px; }
+}
+@media (max-height: 820px) {
+  :root { --size-field: 364px; }
+}
+/* Settings stands beside the page, not over it (useWide in shared/usePhone.ts has the same query): the page is as narrow
+   as on a small screen, so it takes those sizes. */
+@media (min-width: 1280px) and (min-height: 500px) {
+  .beside-settings { padding-right: var(--container-drawer); --size-gutter: 20px; --size-gap: 20px; --text-verdict: 55px; --text-reading: 116px; }
+}
+@media (min-width: 1280px) and (max-width: 1360px) { :root { --container-drawer: 340px; } }
+
+/* The page's own line colours, resolved here, so that a floating surface inside a field can return to them. */
+:root {
+  --page-ink: var(--color-ink);
+  --page-ink-soft: var(--color-ink-soft);
+  --page-line: var(--color-line);
+  --page-grid: var(--color-grid);
+  --page-curve: var(--color-curve);
+  --page-wash: var(--color-wash);
+}
+
+/* Utilities with no theme namespace of their own */
+@utility min-h-target { min-height: var(--size-target); }
+/* Paddings that also stay clear of the notch and the home bar of a phone. */
+@utility safe-bottom { padding-bottom: max(16px, env(safe-area-inset-bottom)); }
+@utility safe-drawer { padding-bottom: max(20px, env(safe-area-inset-bottom)); padding-right: max(20px, env(safe-area-inset-right)); }
+@utility z-drawer { z-index: 8500; }
+@utility z-dialog { z-index: 9000; }
+@utility z-toast { z-index: 10000; }
+
+@layer base {
+  html { font-size: 16px; }
+
+  /* Safari scrolls to what gets the focus, also when told not to: this keeps the title of a dialog in sight. */
+  [role="dialog"] [tabindex="-1"] { scroll-margin-top: 96px; }
+
+  /* Buttons show that they can be pressed. */
+  button, [role="button"], summary { cursor: pointer; }
+  /* Two quick taps on a control are two taps, not a zoom (Safari); pinching still zooms. */
+  a, button, label, select, input, summary { touch-action: manipulation; }
+  :disabled { cursor: not-allowed; }
+
+  body {
+    background-color: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+    font-variant-numeric: tabular-nums;
+    overflow-x: hidden;
+  }
+
+  *, *::before, *::after { border-color: var(--color-line); }
+
+  h1, h2 { font-size: var(--text-xl); line-height: var(--text-xl--line-height); font-weight: 700; }
+  h3 { font-size: var(--text-base); line-height: 24px; font-weight: 600; }
+  kbd { font: 600 var(--text-xs)/18px var(--font-sans); border: 1px solid currentColor; border-radius: var(--radius-key); padding: 0 5px; }
+
+  .label { font-size: var(--text-base); font-weight: 600; }
+  label:not(:has(> input)) { font-weight: 500; }
+
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    background-color: var(--color-page);
+    border: var(--stroke-edge) solid var(--color-line);
+    color: var(--color-ink);
+    border-radius: var(--radius-control);
+    font-weight: 400;
+    min-height: var(--size-target);
+    padding: 8px 12px;
+    max-width: 100%;
+    width: 100%;
+  }
+  textarea { min-height: 88px; }
+  input::placeholder, textarea::placeholder { color: var(--color-ink-soft); opacity: 1; }
+  input[aria-invalid="true"]:not([type="checkbox"]):not([type="radio"]),
+  textarea[aria-invalid="true"] { border: var(--stroke-frame) solid var(--color-ink); }
+  select:disabled, input:disabled, textarea:disabled { color: var(--color-disabled); border: var(--stroke-edge) dashed var(--color-disabled); }
+
+  input[type="checkbox"], input[type="radio"] {
+    accent-color: var(--color-ink);
+    cursor: pointer; width: 20px; height: 20px; flex: none;
+  }
+  label:has(> input[type="checkbox"]), label:has(> input[type="radio"]) {
+    display: flex; align-items: center; gap: 12px; min-height: var(--size-target); cursor: pointer;
+  }
+  input[type="range"] { accent-color: var(--color-ink); min-height: var(--size-target); }
+  option { background-color: var(--color-page); color: var(--color-ink); }
+
+  /* Visible focus: a thick ink outline, 2 px away, with the page between */
+  :focus { outline: none; }
+  :focus-visible { outline: var(--stroke-frame) solid var(--color-ink); outline-offset: 2px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* A table of a page to read (features/research/technical/Table.tsx). Beside "On this page" it also takes the empty room
+   right of the text. What still doesn't fit scrolls: the bar always shows, and so does a shadow at the edge while there
+   is more, because an iPhone draws no bar. The shadow lies under a cover that scrolls along with the text. */
+@layer components {
+  .wide-table {
+    overflow-x: auto;
+    background:
+      linear-gradient(to left, var(--color-page) 50%, transparent) right / 48px 100% no-repeat local,
+      linear-gradient(to left, var(--color-line), transparent) right / 16px 100% no-repeat scroll;
+  }
+  .wide-table::-webkit-scrollbar { height: 12px; }
+  .wide-table::-webkit-scrollbar-track { background: var(--color-wash); }
+  .wide-table::-webkit-scrollbar-thumb { background: var(--color-line); }
+  .wide-table .words { min-width: 104px; }
+  .wide-table :is(th, td):first-child { position: sticky; left: 0; background: var(--color-page); }
+  @media (max-width: 767px) { .wide-table .words:not(:first-child) { min-width: 144px; } }
+  @media (min-width: 1024px) {
+    .wide-table {
+      width: max-content;
+      min-width: 100%;
+      /* From the left of the text (220 + 64 px into the page) to the right gutter. */
+      max-width: min(1120px, 100vw - max(0px, (100vw - 1120px) / 2) - 284px - 2 * var(--size-gutter));
+    }
+  }
+}
+
+@layer components {
+  /* ── Buttons: drawn --size-control high, hit over --size-target ── */
+  .btn {
+    position: relative;
+    display: inline-flex; align-items: center; justify-content: center;
+    gap: 8px;
+    min-width: 44px; min-height: var(--size-control);
+    padding: 0 14px;
+    border: var(--stroke-edge) solid var(--color-line);
+    border-radius: var(--radius-control);
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-weight: 500;
+    text-decoration: none;
+    user-select: none; white-space: nowrap;
+  }
+  /* Invisible hit area: 48 px high whatever the drawn height (the inset starts inside the border) */
+  .btn::after { content: ''; position: absolute; left: 0; right: 0; top: -5.5px; bottom: -5.5px; }
+  .btn:hover { border-color: var(--color-ink); background: var(--color-wash); }
+
+  .btn-quiet { border-color: transparent; }
+
+  /* Main, selected and pressed: solid ink */
+  .btn-primary, .btn[aria-pressed="true"], .btn[data-on] { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-on-ink); }
+  .btn-primary { font-weight: 600; }
+  .btn-primary:hover, .btn[aria-pressed="true"]:hover, .btn[data-on]:hover {
+    background: var(--color-ink);
+    box-shadow: inset 0 0 0 2px var(--color-ink), inset 0 0 0 3.5px var(--color-on-ink);
+  }
+
+  .btn:disabled {
+    color: var(--color-disabled); border: var(--stroke-edge) dashed var(--color-disabled);
+    background: none; box-shadow: none; font-weight: 400;
+  }
+
+  .btn-lg { min-height: var(--size-target); padding: 0 24px; font-size: var(--text-lg); }
+  .btn-lg::after { top: -1.5px; bottom: -1.5px; }
+
+  /* A button or link in a line of text; hit over 48 px */
+  .text-link {
+    position: relative; font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 500; color: var(--color-ink);
+    white-space: nowrap; text-decoration: underline; text-underline-offset: 4px;
+  }
+  .text-link::after { content: ''; position: absolute; left: 0; right: 0; top: -16px; bottom: -16px; }
+
+  /* ── Segmented control ── */
+  .seg { display: inline-flex; padding: 3px; border-radius: var(--radius-control); box-shadow: inset 0 0 0 var(--stroke-edge) var(--color-line); }
+  .seg-option {
+    position: relative; min-width: 44px; min-height: 34px; padding: 0 var(--seg-pad, 13px); border-radius: 7px;
+    font-weight: 500; white-space: nowrap;
+  }
+  .seg-fill { --seg-pad: 4px; display: flex; width: 100%; max-width: 384px; }
+  .seg-fill .seg-option { flex: 1 1 auto; }
+  .seg-option::after { content: ''; position: absolute; left: 0; right: 0; top: -7px; bottom: -7px; }
+  .seg-option:hover { background: var(--color-wash); }
+  /* No heavier weight when chosen or pressed: a wider word would move what stands beside it. */
+  .seg-option:is([aria-checked="true"], [aria-selected="true"]) { background: var(--color-ink); color: var(--color-on-ink); }
+  .seg-option:disabled { color: var(--color-disabled); background: none; }
+  .seg-option[aria-checked="true"]:disabled { outline: var(--stroke-edge) dashed var(--color-disabled); outline-offset: -2px; }
+
+  /* ── Method chip: a box that says on or off, the method's line, its name ── */
+  .chip {
+    position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: var(--size-control);
+    padding: 0 8px 0 0; font-weight: 500; white-space: nowrap;
+  }
+  .chip::after { content: ''; position: absolute; left: 0; right: 0; top: -4px; bottom: -4px; }
+  .ck { display: grid; place-items: center; flex: none; width: 22px; height: 22px; border: var(--stroke-edge) solid var(--color-line); border-radius: 6px; }
+  .chip[aria-pressed="true"] .ck { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-on-ink); }
+  .chip:hover .ck { border-color: var(--color-ink); box-shadow: 0 0 0 2px var(--color-wash); }
+  .chip:disabled { color: var(--color-disabled); }
+  .chip:disabled .ck { border-style: dashed; border-color: var(--color-disabled); }
+
+  /* The (i): small, with a full touch target around it. */
+  .info-button {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; margin: -12px -8px;
+    color: var(--color-ink-soft);
+  }
+  .info-button:hover, .info-button[aria-expanded="true"] { color: var(--color-ink); }
+
+  /* ── Boxes ── */
+  .card { border: var(--stroke-edge) solid var(--color-line); border-radius: var(--radius-card); background: var(--color-page); }
+  /* Everything that floats: menu, tooltip, popover, dialog, toast */
+  .surface, .meter-panel {
+    --color-ink: var(--page-ink); --color-ink-soft: var(--page-ink-soft); --color-line: var(--page-line);
+    --color-grid: var(--page-grid); --color-curve: var(--page-curve); --color-wash: var(--page-wash);
+  }
+  .surface {
+    background: var(--color-page); color: var(--color-ink);
+    border: var(--stroke-edge) solid var(--color-ink); border-radius: var(--radius-control);
+    text-align: left; white-space: normal;
+  }
+  /* A dashed label: estimated, remark, out of date, not confirmed */
+  .tag { display: inline-block; border: var(--stroke-edge) dashed currentColor; border-radius: 6px; padding: 0 6px; font-weight: 600; white-space: nowrap; }
+
+  /* ── The field: the thing in hand. Colour and frame change together ── */
+  .field {
+    position: relative;
+    padding: 14px var(--size-gutter);
+    color: var(--color-on-field);
+    background-color: var(--color-field-act);
+    transition: background-color var(--duration-field) var(--ease-field);
+    /* Line work inside it takes the field's colours, so text-ink-soft, borders and icons work unchanged. */
+    --color-ink: var(--color-on-field);
+    --color-ink-soft: var(--color-on-field-soft);
+    --color-line: var(--color-on-field-line);
+    --color-grid: var(--color-on-field-line);
+    --color-curve: var(--color-on-field-line);
+    --color-wash: var(--color-on-field-wash);
+  }
+  .field[data-state="good"] { background-color: var(--color-field-good); }
+  .field[data-state="wait"] { background-color: var(--color-field-wait); }
+  .field::after { content: ''; position: absolute; pointer-events: none; }
+  .field[data-state="good"]::after { inset: 4px; border: var(--stroke-field) solid var(--color-on-field); }
+  .field[data-state="wait"]::after { inset: 5px; border: var(--stroke-frame) dashed var(--color-on-field-soft); }
+  .field :focus-visible { outline-color: var(--color-on-field); }
+  .field .btn { background: transparent; border-color: var(--color-on-field); color: var(--color-on-field); }
+  .field .btn:hover { background: var(--color-field-zone); }
+  .field .btn-primary, .field .btn[aria-pressed="true"] { background: var(--color-field-button); border-color: var(--color-field-button); color: var(--color-on-field-button); }
+  .field .btn-primary { font-weight: 700; }
+  .field .btn-primary:hover, .field .btn[aria-pressed="true"]:hover { background: var(--color-field-button); box-shadow: inset 0 0 0 3px var(--color-on-field-button); }
+  .field .btn:disabled { background: none; border-color: var(--color-on-field-line); color: var(--color-on-field-line); }
+  .field .surface :focus-visible { outline-color: var(--color-ink); }
+
+  /* ── Empty and loading: dashed outlines ── */
+  .skeleton { height: 18px; border: 1px dashed var(--color-line); border-radius: var(--radius-key); }
+}
+
+/* ============================================================
+   KEYBOARD: every key has an outline; the fill says the state and a mark says it without colour.
+   ============================================================ */
+
+@layer components {
+  .pkey {
+    --fill: var(--color-key-white);
+    position: absolute; top: 0; padding: 0;
+    border: 1px solid var(--color-key-edge);
+    border-radius: 0 0 var(--radius-key) var(--radius-key);
+    background: var(--fill);
+  }
+  .pkey-white { z-index: 1; }
+  .pkey-black { --fill: var(--color-key-black); z-index: 2; }
+  .pkey-passed.pkey-white { --fill: var(--color-key-passed-white); }
+  .pkey-passed.pkey-black { --fill: var(--color-key-passed-black); }
+  .pkey-doubtful.pkey-white { --fill: var(--color-key-doubtful-white); }
+  .pkey-doubtful.pkey-black { --fill: var(--color-key-doubtful-black); }
+  .pkey-notMeasured.pkey-white { --fill: var(--color-key-unmeasured-white); }
+  .pkey-notMeasured.pkey-black { --fill: var(--color-key-unmeasured-black); }
+
+  /* Tuning progress: the tuned colour rises with the share of strings, with a dark line at the top of the fill */
+  .pkey-partly, .pkey-tuned { --tuned: var(--color-key-tuned-white); }
+  .pkey-partly.pkey-black, .pkey-tuned.pkey-black { --tuned: var(--color-key-tuned-black); }
+  .pkey-partly { background: linear-gradient(to top, var(--tuned) calc(var(--share) - 2px), var(--color-key-edge) 0 var(--share), var(--fill) 0); }
+  .pkey-tuned { background: var(--tuned); }
+
+  .pkey:hover { box-shadow: inset 0 -5px var(--color-curve); }
+  .pkey-selected, .pkey-selected:hover { z-index: 5; box-shadow: 0 0 0 2px var(--color-page), 0 0 0 5px var(--color-ink); }
+  .pkey:focus-visible { z-index: 6; outline-offset: 6px; }
+
+  /* The mark: a patch near the bottom of the key, or of a legend swatch */
+  .kmark {
+    position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%);
+    display: grid; place-items: center; width: 15px; height: 15px; border-radius: 50%;
+    background: var(--color-key-mark); color: var(--color-key-on-mark);
+    font-size: var(--text-xs); line-height: 1; font-weight: 700; pointer-events: none;
+  }
+  .pkey-black .kmark { width: 13px; height: 13px; bottom: 2px; }
+  /* An estimate is normal in the high notes: a plain sign, without the patch that asks for attention. */
+  .kmark-estimated { background: none; }
+  .kmark-tick { background: none; color: var(--color-key-mark); }
+  .pkey-black .kmark-tick { color: var(--color-key-on-mark); }
+  .kmark-first { width: 11px; height: 11px; background: none; border: 2.5px solid var(--color-key-on-mark); }
+  .kmark-recording { width: 12px; height: 12px; background: var(--color-key-on-mark); box-shadow: 0 0 0 2px var(--color-key-mark); }
+
+  .pkey-tag {
+    position: absolute; top: 58px; transform: translateX(-50%); z-index: 7;
+    padding: 0 8px; border-radius: 6px; line-height: 21px;
+    background: var(--color-ink); color: var(--color-on-ink); font-size: var(--text-sm); font-weight: 700;
+    pointer-events: none; white-space: nowrap;
+  }
+
+  /* A swatch of the legend: a small white key */
+  .kswatch {
+    position: relative; display: block; flex: none; width: 15px; height: 18px;
+    border: 1px solid var(--color-key-edge); border-radius: 0 0 3px 3px; outline: 1px solid var(--color-line);
+    background: var(--color-key-white);
+  }
+  .kswatch .kmark { width: 13px; height: 13px; bottom: 1px; }
+  .kswatch-passed { background: var(--color-key-passed-white); }
+  .kswatch-doubtful { background: var(--color-key-doubtful-white); }
+  .kswatch-notMeasured { background: var(--color-key-unmeasured-white); }
+  .kswatch-partly { background: linear-gradient(to top, var(--color-key-tuned-white) 45%, var(--color-key-edge) 0 53%, var(--color-key-white) 0); }
+  .kswatch-tuned { background: var(--color-key-tuned-white); }
+}
+
+/* ============================================================
+   PIANOS: the field and the rows share four columns: the piano, its keys, what to do, its menu. The four steps line up with them.
+   ============================================================ */
+
+@layer components {
+  .piano-field, .piano-row, .piano-steps { display: grid; align-items: start; gap: 12px var(--size-gap); }
+  .piano-field, .piano-row { grid-template: "name menu" "keys keys" "action action" / minmax(0, 1fr) 48px; }
+  .piano-steps { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  @container (min-width: 880px) {
+    .piano-field, .piano-row, .piano-steps { --name: 280px; --action: 220px; }
+    .piano-field, .piano-row { grid-template: "name keys action menu" / var(--name) minmax(0, 1fr) var(--action) 48px; }
+    .piano-steps { grid-template-columns: var(--name) minmax(0, 1fr) minmax(0, 1fr) calc(var(--action) + var(--size-gap) + 48px); }
+  }
+  @container (min-width: 1340px) {
+    .piano-field, .piano-row, .piano-steps { --name: 330px; }
+  }
+}
+
+/* ============================================================
+   TUNE: the field's three columns, the right one's fixed rows, the string buttons and the instruments.
+   Every row keeps its height, so no state moves anything.
+   ============================================================ */
+
+@layer components {
+  .tune-grid { display: grid; gap: 16px var(--size-gap); }
+  /* The columns go side by side when the field is wide enough; narrower, they stack. At 1280 px beside Settings it is
+     900, or 885 with a scrollbar. */
+  @container (min-width: 880px) {
+    .tune-grid {
+      grid-template-columns: 240px minmax(0, 1fr) 360px;
+      grid-template-rows: minmax(0, 1fr);
+      height: calc(var(--size-field) - 28px);
+    }
+  }
+  @container (min-width: 1300px) {
+    .tune-grid { grid-template-columns: 270px minmax(0, 1fr) 420px; }
+  }
+  .reading-row { display: flex; height: 108px; align-items: center; container-type: inline-size; --side: 88px; --chars: 5; }
+  /* As large as the state allows, and always whole: a long number is smaller, so that what stands beside it fits too. */
+  .reading-number {
+    font-size: min(var(--text-reading), calc((100cqi - var(--side)) / (var(--chars) * 0.58 - 0.34)));
+    line-height: var(--text-reading--line-height);
+  }
+  .reading-side { flex: none; width: var(--side); padding-left: 8px; }
+  .verdict-row { display: flex; height: 120px; align-items: center; gap: 12px; overflow: hidden; line-height: 0.95; }
+  /* No number to show (silent, another note): the words take its room too. */
+  .verdict-only { height: 228px; flex-wrap: wrap; align-content: center; }
+  .detail-row { display: flex; height: 60px; align-items: center; justify-content: space-between; gap: 8px; overflow: hidden; }
+  /* Whole lines only: the first ones say what to do. */
+  .detail-row > p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  @media (max-height: 820px) {
+    /* The right column's rows and buttons need 336 px. */
+    .reading-row { height: 92px; }
+    .verdict-row { height: 104px; }
+    /* Two lines that stay clear of the number above. Important: the size is a utility. */
+    .verdict-row:not(.verdict-only) [data-long] { font-size: 44px !important; }
+    .verdict-only { height: 196px; }
+    .detail-row { height: 44px; }
+  }
+
+  .string-button {
+    min-height: var(--size-target); border-radius: var(--radius-control); line-height: 18px;
+    border: var(--stroke-edge) solid var(--color-on-field);
+  }
+  .string-button[data-role="muted"] { border-style: dashed; border-color: var(--color-on-field-line); }
+  .string-button[data-role="tune"] { background: var(--color-field-button); border-color: var(--color-field-button); color: var(--color-on-field-button); }
+  .string-button:hover:not([aria-pressed="true"]) { background: var(--color-field-zone); }
+  /* The pins are filled with the field's colour, so the string does not show through them. */
+  .field { --pin-fill: var(--color-field-act); }
+  .field[data-state="good"] { --pin-fill: var(--color-field-good); }
+  .field[data-state="wait"] { --pin-fill: var(--color-field-wait); }
+  /* While a new verdict is held back the field keeps its colour, and no frame. */
+  .field[data-frame="none"]::after { border: 0; }
+
+}
+
+/* The selected note on Compare stays at the foot of the window until its own place is reached; what does not fit scrolls
+   inside it. */
+@layer components {
+  @container (min-width: 60rem) {
+    .note-field { position: sticky; bottom: 0; z-index: 10; height: var(--size-note-field); }
+    .note-field > * { height: 100%; }
+    .note-field > * > * { max-height: 100%; overflow-y: auto; scrollbar-width: thin; }
+  }
+}
+
+/* The instruments under the field: a row of tiles, and the open one below at a fixed height. */
+@layer components {
+  /* Where they do not fit the row scrolls sideways; the padding leaves room for the pointer and the focus outline. */
+  .tiles {
+    position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 12px;
+    padding: 0 var(--size-gutter) 12px; overflow-x: auto; scroll-padding-inline: var(--size-gutter);
+  }
+  .tile {
+    position: relative; display: flex; height: 92px; flex-direction: column; gap: 4px; padding: 8px 12px; text-align: left;
+    border: var(--stroke-edge) solid var(--color-line); border-radius: var(--radius-card); background: var(--color-page);
+  }
+  @media (max-height: 820px) { .tile { height: 84px; } }
+  .tile:hover { border-color: var(--color-ink); }
+  .tile:focus-visible { outline-offset: -8px; }
+  /* The open one has a thick edge, drawn inside so that nothing moves, and points at its panel. */
+  .tile[aria-selected="true"] { border-color: var(--color-ink); box-shadow: inset 0 0 0 1.5px var(--color-ink); }
+  .tile[aria-selected="true"]::after {
+    content: ''; position: absolute; top: 100%; left: 50%; margin-left: -10px;
+    border: 10px solid transparent; border-top-color: var(--color-ink); border-bottom: 0;
+  }
+  .instrument-panel { position: relative; display: flex; align-items: flex-start; gap: 12px; height: 188px; margin: 0 var(--size-gutter); }
+  @media (max-height: 820px) { .instrument-panel { height: 180px; } }
+  @media (max-width: 767px) { .instrument-panel { height: 256px; } }
+  .beat-table { width: 100%; table-layout: fixed; font-size: var(--text-sm); }
+  .beat-table thead th { height: 24px; padding: 0 12px 0 0; font-size: var(--text-xs); font-weight: 400; color: var(--color-ink-soft); }
+  .beat-table tbody th, .beat-table td { height: 32px; padding: 0 12px 0 0; border-top: 1px solid var(--color-line); line-height: 16px; white-space: nowrap; }
+  /* Where the column is narrow the other note goes under the interval. */
+  .beat-table tbody th { font-weight: 500; white-space: normal; }
+  .beat-table th:last-child, .beat-table td:last-child { padding-right: 0; }
+  @media (max-width: 767px) { .beat-table thead th, .beat-table tbody th, .beat-table td { padding-right: 6px; } .beat-table thead th { white-space: normal; line-height: 14px; } }
+  .beat-trace { position: relative; display: block; height: 26px; }
+  .beat-trace:empty { border: 1px solid var(--color-line); }
+}
+
+/* Read by shared/usePlaced.ts, so that nothing that opens goes under the notch or the home bar. */
+:root { --safe-top: env(safe-area-inset-top); --safe-right: env(safe-area-inset-right); --safe-bottom: env(safe-area-inset-bottom); --safe-left: env(safe-area-inset-left); }
+
+/* Hollow digits: a pitch that is an estimate. */
+@utility hollow { -webkit-text-stroke: 1.5px currentColor; -webkit-text-fill-color: transparent; }
+
+/* ============================================================
+   PHONE (shared/usePhone.ts has the same query): Tune and Record are one screen that does not scroll. The same parts
+   stand in one column upright, and in three on its side with the buttons at the right thumb. The room comes from dvh
+   (Safari's own bars come and go) and stays clear of the notch and the home bar; nothing is fixed to the window's foot.
+   ============================================================ */
+/* Not in a layer, as the sizes for a small desktop above. */
+@media (max-width: 599px), (max-height: 499px) and (orientation: landscape) {
+  :root {
+    --size-gutter: max(16px, env(safe-area-inset-left), env(safe-area-inset-right));
+    --text-note: 60px; --text-note--line-height: 54px; --text-verdict: 52px; --text-reading: 112px; --text-reading--line-height: 100px;
+  }
+}
+@media (max-width: 599px) and (max-height: 600px) { :root { --text-note: 52px; --text-note--line-height: 48px; --text-verdict: 46px; --text-reading: 92px; } }
+@media (max-height: 499px) and (orientation: landscape) { :root { --text-note: 52px; --text-note--line-height: 48px; --text-verdict: 44px; --text-reading: 88px; } }
+@layer base {
+  .shell { padding-bottom: env(safe-area-inset-bottom); }
+  @media (max-width: 599px), (max-height: 499px) and (orientation: landscape) { kbd { display: none; } }
+}
+@layer components {
+  .phone-bar { flex: none; padding: 0 max(4px, env(safe-area-inset-right)) 0 max(4px, env(safe-area-inset-left)); }
+  .sheet-steps { display: none; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .shell:has(.one-screen) { height: 100dvh; min-height: 0; overflow: hidden; padding-bottom: 0; }
+  .field.one-screen { display: flex; flex: 1; min-height: 0; padding-top: 10px; padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+  .field.one-screen[data-state="good"]::after { inset: 3px; border-width: 4px; }
+  .field.one-screen[data-state="wait"]::after { inset: 3px; border-width: 2px; }
+
+  .phone-grid {
+    display: grid; width: 100%; min-height: 0; grid-template: "head" 76px "read" auto "main" minmax(0, 1fr) "status" minmax(48px, auto) "buttons" 60px / minmax(0, 1fr);
+    /* The rows of the reading, a little lower than on a desktop. */
+    .readout { grid-area: read; }
+    .reading-row { height: 100px; }
+    .verdict-row { height: 54px; }
+    .verdict-only { height: 154px; }
+    .detail-row { height: 44px; }
+    /* Important: the size is a utility. */
+    .verdict-row:not(.verdict-only) [data-long] { font-size: 32px !important; line-height: 27px !important; }
+  }
+  .phone-head { grid-area: head; display: flex; min-width: 0; align-items: stretch; justify-content: space-between; gap: 8px; }
+  .phone-main { grid-area: main; min-width: 0; min-height: 0; }
+  /* On Tune: what is shown and the curve in use, and below them the meter or an instrument. */
+  .phone-main-named { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); gap: 4px; }
+  .meter-row { display: flex; height: 28px; align-items: center; gap: 12px; }
+  /* Small, but hit over 48 px: up over the line of words, and a little over the meter. */
+  .meter-button {
+    position: relative; display: flex; height: 28px; align-items: center; gap: 4px; padding: 0 6px 0 10px; white-space: nowrap;
+    border: var(--stroke-edge) solid var(--color-on-field); border-radius: var(--radius-control); font-size: var(--text-sm); font-weight: 500;
+  }
+  .meter-button::after { content: ''; position: absolute; inset: -10px 0; }
+  /* So low that the list ends above the buttons at the thumb: a double tap in it marks nothing. */
+  .meter-list { display: grid; width: calc(100vw - 2 * var(--size-gutter)); grid-template-columns: repeat(3, 1fr); font-size: var(--text-sm); }
+  /* Important: the padding is a utility. */
+  .meter-list button { padding: 0 4px !important; text-align: center; line-height: 18px; }
+  .meter-list [aria-checked="true"] { background: var(--color-ink); color: var(--color-on-ink); }
+  .meter-curve { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; min-width: 0; flex: 1; overflow: hidden; font-size: var(--text-xs); line-height: 14px; }
+  /* An instrument is the page's own drawing, on the page's own ground. */
+  .meter-panel { position: absolute; inset: 0; padding: 4px; overflow: hidden; border-radius: var(--radius-key); background: var(--color-page); color: var(--color-ink); }
+  .meter-message {
+    position: absolute; top: 50%; left: 50%; width: max-content; max-width: 100%; transform: translate(-50%, -50%); padding: 0 8px; text-align: center; text-wrap: balance;
+    background: var(--color-page); font-weight: 600;
+  }
+  .meter-strobe-message { background: var(--pin-fill); font-size: var(--text-lg); line-height: 24px; }
+  /* Over the heads of the columns, so that every number stays in sight. */
+  [data-instrument="intervals"] .meter-message { top: 0; left: auto; right: 0; transform: none; padding: 0 0 0 8px; font-size: var(--text-xs); line-height: 18px; }
+  .meter-value { position: absolute; top: 4px; right: 4px; padding: 0 4px; background: var(--color-page); font-size: var(--text-sm); font-weight: 600; }
+  .meter-panel .beat-table { height: 100%; }
+  .meter-panel .beat-table :is(th, td) { height: auto; }
+  .phone-status { grid-area: status; min-width: 0; }
+  .phone-buttons { grid-area: buttons; display: grid; grid-template-columns: 76px 1fr 84px; gap: 8px; }
+  .phone-buttons .btn { min-height: 100%; padding: 0 6px; font-size: var(--text-lg); }
+  /* As many as the state offers. */
+  .phone-buttons-wrap { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; }
+  .phone-corner { display: none; }
+
+  @media (max-height: 600px) and (orientation: portrait) {
+    .phone-grid {
+      grid-template-rows: 70px auto minmax(0, 1fr) minmax(44px, auto) 56px;
+      .reading-row { height: 80px; } .verdict-row { height: 46px; } .verdict-only { height: 126px; }
+      .verdict-row:not(.verdict-only) [data-long] { font-size: 28px !important; line-height: 23px !important; }
+      /* Another note: the mark beside the words, no room above them. */
+      .verdict-only:has(svg) { flex-wrap: nowrap; [data-long] { font-size: 36px !important; } }
+    }
+  }
+  @media (max-height: 499px) and (orientation: landscape) {
+    .shell:has(.one-screen) > .phone-bar { display: none; }
+    body:has(.one-screen) .sheet-steps { display: grid; }
+    .phone-grid {
+      column-gap: 16px;
+      /* The notes under More take their room from the buttons, not from the reading. */
+      --notes: 0px;
+      &:has(.phone-corner p) { --notes: 12px; }
+      &:has(.phone-corner p + p) { --notes: 48px; }
+      grid-template: "head main corner" 72px "read main corner" var(--notes) "read main buttons" auto "status main buttons" minmax(0, 1fr) / minmax(0, 296px) minmax(0, 1fr) 116px;
+      .reading-row { height: 80px; } .verdict-row { height: 46px; } .verdict-only { height: 126px; }
+      .verdict-row:not(.verdict-only) [data-long] { font-size: 28px !important; line-height: 23px !important; }
+      /* Another note: the mark beside the words, no room above them. */
+      .verdict-only:has(svg) { flex-wrap: nowrap; [data-long] { font-size: 36px !important; } }
+    }
+    /* Between the reading and the buttons there is height, not width. */
+    .meter-row { height: auto; flex-wrap: wrap; gap: 4px 12px; }
+    .meter-curve { flex: 0 0 100%; }
+    /* Two columns that end before the buttons at the right. */
+    .meter-list { width: 264px; grid-template-columns: repeat(2, 1fr); margin-left: min(0px, 100vw - 2 * var(--size-gutter) - 708px); }
+    .phone-corner { grid-area: corner; display: flex; flex-direction: column; gap: 4px; }
+    .phone-buttons { grid-template: 1fr 1.4fr 1fr / 1fr; padding-top: 8px; }
+    .phone-buttons-wrap { grid-template: none; grid-auto-flow: row; grid-auto-rows: 1fr; }
+  }
+
+  /* One octave for a finger. */
+  .pkey-large { font-weight: 600; font-size: var(--text-sm); }
+  .pkey-name { position: absolute; inset-inline: 0; bottom: 24px; text-align: center; color: var(--color-key-on-mark); }
+  .pkey-black .pkey-name { bottom: 16px; color: var(--color-key-mark); }
+  .pkey-large.pkey-selected.pkey-white { z-index: 1; box-shadow: inset 0 0 0 4px var(--color-ink); }
+}

@@ -1,0 +1,10 @@
+study,piano,method,range,keys,mean_minus_tuner,rms,source
+Hinrichsen 2012,"upright, make not given","lowest entropy, 2012 method",A0 to C8,88,1.0,4.9,"ours, measured from the drawing of his Fig. 9; the tuner's points at B0 and C8 fall outside the frame, and without them the rms is 4.2"
+Hinrichsen 2012,"upright, make not given","lowest entropy, 2012 method",A0 to B2,27,3.6,5.9,"ours, measured from the drawing of his Fig. 9; includes B0, outside the frame"
+Hinrichsen 2012,"upright, make not given","lowest entropy, 2012 method",C3 to C6,37,0.7,2.6,"ours, measured from the drawing of his Fig. 9"
+Hinrichsen 2012,"upright, make not given","lowest entropy, 2012 method",C♯6 to C8,24,-1.6,6.1,"ours, measured from the drawing of his Fig. 9; includes C8, outside the frame"
+Szwajcowski and Pilch 2020,Kawai K18 upright,"lowest entropy, limits per octave","A0 to F♯7, every third key",27,1.6,12.5,"ours, their Table 2 minus our reading of their Fig. 6"
+Tuovinen and others 2019,Yamaha grand,"intervals, chosen per region",A0 to C8,88,,5.1,their Table 3
+Tuovinen and others 2019,Yamaha grand,"intervals, chosen per region",A0 to E3,32,,3.2,their Table 3
+Tuovinen and others 2019,Yamaha grand,"intervals, chosen per region",F♯4 to C8,43,,6.3,"their Table 3, which says F♯3; their text and Fig. 7 have F♯4 (key 46). The thesis has 6.8, which fits the total of 5.1"
+Tuovinen and others 2019,Yamaha grand,"octaves, weighted by loudness of beats",A0 to C8,88,,5.7,"their Table 4 and conclusion; their p. 7 and the thesis say 6.1"

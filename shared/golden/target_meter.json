@@ -1,0 +1,332 @@
+{
+ "format_version": 1,
+ "sample_rate": 44100,
+ "duration_s": 1.0,
+ "decay_tau_s": 0.4,
+ "cases": [
+  {
+   "midi": 76,
+   "piano": 1.0,
+   "f_et_hz": 659.25511,
+   "target_cents": 0.7915,
+   "f1_hz": 659.98822,
+   "key_b": 0.00130933,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 76,
+   "piano": 1.0,
+   "f_et_hz": 659.25511,
+   "target_cents": 0.7915,
+   "f1_hz": 659.98822,
+   "key_b": null,
+   "tolerance_cents": 0.7095
+  },
+  {
+   "midi": 79,
+   "piano": 1.0,
+   "f_et_hz": 783.99087,
+   "target_cents": 1.0955,
+   "f1_hz": 785.15732,
+   "key_b": 0.00170933,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 79,
+   "piano": 1.0,
+   "f_et_hz": 783.99087,
+   "target_cents": 1.0955,
+   "f1_hz": 785.15732,
+   "key_b": null,
+   "tolerance_cents": 0.7743
+  },
+  {
+   "midi": 82,
+   "piano": 1.0,
+   "f_et_hz": 932.32752,
+   "target_cents": 1.4499,
+   "f1_hz": 934.14948,
+   "key_b": 0.00223207,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 82,
+   "piano": 1.0,
+   "f_et_hz": 932.32752,
+   "target_cents": 1.4499,
+   "f1_hz": 934.14948,
+   "key_b": null,
+   "tolerance_cents": 0.8591
+  },
+  {
+   "midi": 85,
+   "piano": 1.0,
+   "f_et_hz": 1108.73052,
+   "target_cents": 2.0052,
+   "f1_hz": 1111.63218,
+   "key_b": 0.00291513,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 85,
+   "piano": 1.0,
+   "f_et_hz": 1108.73052,
+   "target_cents": 2.0052,
+   "f1_hz": 1111.63218,
+   "key_b": null,
+   "tolerance_cents": 0.9703
+  },
+  {
+   "midi": 88,
+   "piano": 1.0,
+   "f_et_hz": 1318.51023,
+   "target_cents": 2.5964,
+   "f1_hz": 1323.00065,
+   "key_b": 0.0038076,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 88,
+   "piano": 1.0,
+   "f_et_hz": 1318.51023,
+   "target_cents": 2.5964,
+   "f1_hz": 1323.00065,
+   "key_b": null,
+   "tolerance_cents": 1.1158
+  },
+  {
+   "midi": 91,
+   "piano": 1.0,
+   "f_et_hz": 1567.98174,
+   "target_cents": 3.3177,
+   "f1_hz": 1574.89135,
+   "key_b": 0.00497359,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 91,
+   "piano": 1.0,
+   "f_et_hz": 1567.98174,
+   "target_cents": 3.3177,
+   "f1_hz": 1574.89135,
+   "key_b": null,
+   "tolerance_cents": 1.3064
+  },
+  {
+   "midi": 94,
+   "piano": 1.0,
+   "f_et_hz": 1864.65505,
+   "target_cents": 4.3301,
+   "f1_hz": 1875.38731,
+   "key_b": 0.00649689,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 94,
+   "piano": 1.0,
+   "f_et_hz": 1864.65505,
+   "target_cents": 4.3301,
+   "f1_hz": 1875.38731,
+   "key_b": null,
+   "tolerance_cents": 1.5559
+  },
+  {
+   "midi": 97,
+   "piano": 1.0,
+   "f_et_hz": 2217.46105,
+   "target_cents": 5.826,
+   "f1_hz": 2234.3574,
+   "key_b": 0.00848695,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 97,
+   "piano": 1.0,
+   "f_et_hz": 2217.46105,
+   "target_cents": 5.826,
+   "f1_hz": 2234.3574,
+   "key_b": null,
+   "tolerance_cents": 1.8826
+  },
+  {
+   "midi": 100,
+   "piano": 1.0,
+   "f_et_hz": 2637.02046,
+   "target_cents": 7.6653,
+   "f1_hz": 2663.3646,
+   "key_b": 0.0110867,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 100,
+   "piano": 1.0,
+   "f_et_hz": 2637.02046,
+   "target_cents": 7.6653,
+   "f1_hz": 2663.3646,
+   "key_b": null,
+   "tolerance_cents": 2.3104
+  },
+  {
+   "midi": 103,
+   "piano": 1.0,
+   "f_et_hz": 3135.96349,
+   "target_cents": 9.9636,
+   "f1_hz": 3176.82186,
+   "key_b": 0.0144831,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 103,
+   "piano": 1.0,
+   "f_et_hz": 3135.96349,
+   "target_cents": 9.9636,
+   "f1_hz": 3176.82186,
+   "key_b": null,
+   "tolerance_cents": 2.8707
+  },
+  {
+   "midi": 106,
+   "piano": 1.0,
+   "f_et_hz": 3729.31009,
+   "target_cents": 12.9569,
+   "f1_hz": 3792.70337,
+   "key_b": 0.01892,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 106,
+   "piano": 1.0,
+   "f_et_hz": 3729.31009,
+   "target_cents": 12.9569,
+   "f1_hz": 3792.70337,
+   "key_b": null,
+   "tolerance_cents": 3.6043
+  },
+  {
+   "midi": 108,
+   "piano": 1.0,
+   "f_et_hz": 4186.00904,
+   "target_cents": 15.5298,
+   "f1_hz": 4271.20962,
+   "key_b": 0.0226097,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 108,
+   "piano": 1.0,
+   "f_et_hz": 4186.00904,
+   "target_cents": 15.5298,
+   "f1_hz": 4271.20962,
+   "key_b": null,
+   "tolerance_cents": 4.2155
+  },
+  {
+   "midi": 76,
+   "piano": 1.5,
+   "f_et_hz": 659.25511,
+   "target_cents": 1.342,
+   "f1_hz": 660.38894,
+   "key_b": 0.00188818,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 79,
+   "piano": 1.5,
+   "f_et_hz": 783.99087,
+   "target_cents": 1.8418,
+   "f1_hz": 785.77966,
+   "key_b": 0.00243335,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 82,
+   "piano": 1.5,
+   "f_et_hz": 932.32752,
+   "target_cents": 2.4243,
+   "f1_hz": 935.09689,
+   "key_b": 0.00313624,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 85,
+   "piano": 1.5,
+   "f_et_hz": 1108.73052,
+   "target_cents": 3.3373,
+   "f1_hz": 1113.11291,
+   "key_b": 0.00404238,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 88,
+   "piano": 1.5,
+   "f_et_hz": 1318.51023,
+   "target_cents": 4.2924,
+   "f1_hz": 1325.22247,
+   "key_b": 0.00521051,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 91,
+   "piano": 1.5,
+   "f_et_hz": 1567.98174,
+   "target_cents": 5.4441,
+   "f1_hz": 1578.19353,
+   "key_b": 0.00671632,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 94,
+   "piano": 1.5,
+   "f_et_hz": 1864.65505,
+   "target_cents": 7.0585,
+   "f1_hz": 1880.36004,
+   "key_b": 0.0086574,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 97,
+   "piano": 1.5,
+   "f_et_hz": 2217.46105,
+   "target_cents": 9.426,
+   "f1_hz": 2241.97327,
+   "key_b": 0.0111596,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 100,
+   "piano": 1.5,
+   "f_et_hz": 2637.02046,
+   "target_cents": 12.2638,
+   "f1_hz": 2674.80039,
+   "key_b": 0.0143849,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 103,
+   "piano": 1.5,
+   "f_et_hz": 3135.96349,
+   "target_cents": 15.7443,
+   "f1_hz": 3193.81812,
+   "key_b": 0.0185426,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 106,
+   "piano": 1.5,
+   "f_et_hz": 3729.31009,
+   "target_cents": 20.22,
+   "f1_hz": 3817.94834,
+   "key_b": 0.023902,
+   "tolerance_cents": 0.5
+  },
+  {
+   "midi": 108,
+   "piano": 1.5,
+   "f_et_hz": 4186.00904,
+   "target_cents": 24.042,
+   "f1_hz": 4304.20914,
+   "key_b": 0.0283102,
+   "tolerance_cents": 0.5
+  }
+ ]
+}

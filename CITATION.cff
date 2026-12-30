@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research or code, please cite it."
+type: software
+title: "Zweving: piano tuning curves from string stiffness"
+authors:
+  - family-names: "Verweij"
+    given-names: "Niek"
+url: "https://zweving.com"
+repository-code: "https://github.com/niekverw/zweving_piano_tuner"
+license: GPL-3.0-or-later
+preferred-citation:
+  type: software
+  title: "Zweving: piano tuning curves from string stiffness"
+  authors:
+    - family-names: "Verweij"
+      given-names: "Niek"
+  year: 2026
+  url: "https://github.com/niekverw/zweving_piano_tuner"

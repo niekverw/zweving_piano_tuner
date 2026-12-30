@@ -1,0 +1,819 @@
+source,midi,key,B_measured,B_line,kind
+Young 1952,60,C4,,0.000347,line
+Young 1952,61,C#4,,0.000378,line
+Young 1952,62,D4,,0.000413,line
+Young 1952,63,D#4,,0.00045,line
+Young 1952,64,E4,,0.000491,line
+Young 1952,65,F4,,0.000535,line
+Young 1952,66,F#4,,0.000584,line
+Young 1952,67,G4,,0.000636,line
+Young 1952,68,G#4,,0.000694,line
+Young 1952,69,A4,,0.000757,line
+Young 1952,70,A#4,,0.000825,line
+Young 1952,71,B4,,0.0009,line
+Young 1952,72,C5,,0.000981,line
+Young 1952,73,C#5,,0.00107,line
+Young 1952,74,D5,,0.00117,line
+Young 1952,75,D#5,,0.00127,line
+Young 1952,76,E5,,0.00139,line
+Young 1952,77,F5,,0.00151,line
+Young 1952,78,F#5,,0.00165,line
+Young 1952,79,G5,,0.0018,line
+Young 1952,80,G#5,,0.00196,line
+Young 1952,81,A5,,0.00214,line
+Young 1952,82,A#5,,0.00233,line
+Young 1952,83,B5,,0.00255,line
+Young 1952,84,C6,,0.00278,line
+Young 1952,85,C#6,,0.00303,line
+Young 1952,86,D6,,0.0033,line
+Young 1952,87,D#6,,0.0036,line
+Young 1952,88,E6,,0.00393,line
+Young 1952,89,F6,,0.00428,line
+Young 1952,90,F#6,,0.00467,line
+Young 1952,91,G6,,0.00509,line
+Young 1952,92,G#6,,0.00555,line
+Young 1952,93,A6,,0.00605,line
+Young 1952,94,A#6,,0.0066,line
+Young 1952,95,B6,,0.0072,line
+Young 1952,96,C7,,0.00785,line
+Young 1952,97,C#7,,0.00856,line
+Young 1952,98,D7,,0.00934,line
+Young 1952,99,D#7,,0.0102,line
+Young 1952,100,E7,,0.0111,line
+Young 1952,101,F7,,0.0121,line
+Young 1952,102,F#7,,0.0132,line
+Young 1952,103,G7,,0.0144,line
+Young 1952,104,G#7,,0.0157,line
+Young 1952,105,A7,,0.0171,line
+Young 1952,106,A#7,,0.0187,line
+Young 1952,107,B7,,0.0204,line
+Young 1952,108,C8,,0.0222,extrapolated
+Rigaud 2013,60,C4,,0.000308,line
+Rigaud 2013,61,C#4,,0.000338,line
+Rigaud 2013,62,D4,,0.000371,line
+Rigaud 2013,63,D#4,,0.000407,line
+Rigaud 2013,64,E4,,0.000447,line
+Rigaud 2013,65,F4,,0.00049,line
+Rigaud 2013,66,F#4,,0.000538,line
+Rigaud 2013,67,G4,,0.00059,line
+Rigaud 2013,68,G#4,,0.000647,line
+Rigaud 2013,69,A4,,0.00071,line
+Rigaud 2013,70,A#4,,0.000779,line
+Rigaud 2013,71,B4,,0.000854,line
+Rigaud 2013,72,C5,,0.000937,line
+Rigaud 2013,73,C#5,,0.00103,line
+Rigaud 2013,74,D5,,0.00113,line
+Rigaud 2013,75,D#5,,0.00124,line
+Rigaud 2013,76,E5,,0.00136,line
+Rigaud 2013,77,F5,,0.00149,line
+Rigaud 2013,78,F#5,,0.00163,line
+Rigaud 2013,79,G5,,0.00179,line
+Rigaud 2013,80,G#5,,0.00197,line
+Rigaud 2013,81,A5,,0.00216,line
+Rigaud 2013,82,A#5,,0.00237,line
+Rigaud 2013,83,B5,,0.00259,line
+Rigaud 2013,84,C6,,0.00285,line
+Rigaud 2013,85,C#6,,0.00312,line
+Rigaud 2013,86,D6,,0.00343,line
+Rigaud 2013,87,D#6,,0.00376,line
+Rigaud 2013,88,E6,,0.00412,line
+Rigaud 2013,89,F6,,0.00452,line
+Rigaud 2013,90,F#6,,0.00496,line
+Rigaud 2013,91,G6,,0.00544,line
+Rigaud 2013,92,G#6,,0.00597,line
+Rigaud 2013,93,A6,,0.00655,line
+Rigaud 2013,94,A#6,,0.00719,line
+Rigaud 2013,95,B6,,0.00788,line
+Rigaud 2013,96,C7,,0.00865,line
+Rigaud 2013,97,C#7,,0.00949,line
+Rigaud 2013,98,D7,,0.0104,line
+Rigaud 2013,99,D#7,,0.0114,line
+Rigaud 2013,100,E7,,0.0125,line
+Rigaud 2013,101,F7,,0.0137,line
+Rigaud 2013,102,F#7,,0.0151,line
+Rigaud 2013,103,G7,,0.0165,line
+Rigaud 2013,104,G#7,,0.0181,line
+Rigaud 2013,105,A7,,0.0199,line
+Rigaud 2013,106,A#7,,0.0218,line
+Rigaud 2013,107,B7,,0.0239,line
+Rigaud 2013,108,C8,,0.0263,line
+Fletcher 1964 (Hamilton upright),72,C5,,0.0006,calculated from his string sizes
+Fletcher 1964 (Hamilton upright),84,C6,,0.0024,calculated from his string sizes
+Fletcher 1964 (Hamilton upright),96,C7,,0.0058,calculated from his string sizes
+Fletcher 1964 (Hamilton upright),108,C8,,0.024,calculated from his string sizes
+Steinway B (Iowa),22,A#0,,0.000187,not measured or doubtful
+Steinway B (Iowa),23,B0,,0.000178,not measured or doubtful
+Steinway B (Iowa),24,C1,,0.00017,not measured or doubtful
+Steinway B (Iowa),25,C#1,0.000186,0.000162,measured
+Steinway B (Iowa),26,D1,0.000155,0.000155,measured
+Steinway B (Iowa),27,D#1,0.000139,0.000148,measured
+Steinway B (Iowa),28,E1,0.000138,0.000142,measured
+Steinway B (Iowa),29,F1,0.000119,0.000137,measured
+Steinway B (Iowa),30,F#1,0.000118,0.000132,measured
+Steinway B (Iowa),31,G1,0.000107,0.000127,measured
+Steinway B (Iowa),32,G#1,0.000111,0.000123,measured
+Steinway B (Iowa),33,A1,0.000111,0.00012,measured
+Steinway B (Iowa),34,A#1,0.000118,0.000117,measured
+Steinway B (Iowa),35,B1,0.000123,0.000115,measured
+Steinway B (Iowa),36,C2,0.000135,0.000113,measured
+Steinway B (Iowa),37,C#2,0.000115,0.000111,measured
+Steinway B (Iowa),38,D2,0.000128,0.000111,measured
+Steinway B (Iowa),39,D#2,0.000115,0.00011,measured
+Steinway B (Iowa),40,E2,0.000115,0.000111,measured
+Steinway B (Iowa),41,F2,0.000138,0.000112,measured
+Steinway B (Iowa),42,F#2,0.000142,0.000113,measured
+Steinway B (Iowa),43,G2,0.000128,0.000116,measured
+Steinway B (Iowa),44,G#2,0.000121,0.000118,measured
+Steinway B (Iowa),45,A2,0.000125,0.000122,measured
+Steinway B (Iowa),46,A#2,0.000119,0.000126,measured
+Steinway B (Iowa),47,B2,0.000121,0.000132,measured
+Steinway B (Iowa),48,C3,0.000117,0.000138,measured
+Steinway B (Iowa),49,C#3,0.000123,0.000145,measured
+Steinway B (Iowa),50,D3,0.000132,0.000153,measured
+Steinway B (Iowa),51,D#3,0.000138,0.000162,measured
+Steinway B (Iowa),52,E3,0.000151,0.000173,measured
+Steinway B (Iowa),53,F3,0.000172,0.000185,measured
+Steinway B (Iowa),54,F#3,0.000184,0.000198,measured
+Steinway B (Iowa),55,G3,0.000205,0.000212,measured
+Steinway B (Iowa),56,G#3,0.000209,0.000229,measured
+Steinway B (Iowa),57,A3,0.000228,0.000247,measured
+Steinway B (Iowa),58,A#3,0.000234,0.000267,measured
+Steinway B (Iowa),59,B3,0.000278,0.000289,measured
+Steinway B (Iowa),60,C4,0.000305,0.000314,measured
+Steinway B (Iowa),61,C#4,0.000343,0.000341,measured
+Steinway B (Iowa),62,D4,0.000382,0.000371,measured
+Steinway B (Iowa),63,D#4,0.000436,0.000404,measured
+Steinway B (Iowa),64,E4,0.000486,0.00044,measured
+Steinway B (Iowa),65,F4,0.000521,0.00048,measured
+Steinway B (Iowa),66,F#4,0.000574,0.000524,measured
+Steinway B (Iowa),67,G4,0.000647,0.000572,measured
+Steinway B (Iowa),68,G#4,0.000658,0.000626,measured
+Steinway B (Iowa),69,A4,0.000752,0.000684,measured
+Steinway B (Iowa),70,A#4,0.000743,0.000748,measured
+Steinway B (Iowa),71,B4,0.000851,0.000818,measured
+Steinway B (Iowa),72,C5,0.00103,0.000896,measured
+Steinway B (Iowa),73,C#5,0.00101,0.00098,measured
+Steinway B (Iowa),74,D5,0.00104,0.00107,measured
+Steinway B (Iowa),75,D#5,0.00109,0.00118,measured
+Steinway B (Iowa),76,E5,0.00117,0.00129,measured
+Steinway B (Iowa),77,F5,0.00129,0.00141,measured
+Steinway B (Iowa),78,F#5,0.00151,0.00155,measured
+Steinway B (Iowa),79,G5,0.00153,0.00169,measured
+Steinway B (Iowa),80,G#5,0.00166,0.00186,measured
+Steinway B (Iowa),81,A5,0.00187,0.00203,measured
+Steinway B (Iowa),82,A#5,0.00213,0.00223,measured
+Steinway B (Iowa),83,B5,0.0025,0.00244,measured
+Steinway B (Iowa),84,C6,0.00262,0.00268,measured
+Steinway B (Iowa),85,C#6,0.00274,0.00294,measured
+Steinway B (Iowa),86,D6,0.00313,0.00322,measured
+Steinway B (Iowa),87,D#6,0.00345,0.00353,measured
+Steinway B (Iowa),88,E6,0.00366,0.00387,measured
+Steinway B (Iowa),89,F6,0.00453,0.00424,measured
+Steinway B (Iowa),90,F#6,0.00466,0.00465,measured
+Steinway B (Iowa),91,G6,,0.0051,not measured or doubtful
+Steinway B (Iowa),92,G#6,0.00588,0.00559,measured
+Steinway B (Iowa),93,A6,0.00604,0.00613,measured
+Steinway B (Iowa),94,A#6,0.00564,0.00672,measured
+Steinway B (Iowa),95,B6,0.00871,0.00737,measured
+Steinway B (Iowa),96,C7,0.00744,0.00808,measured
+Steinway B (Iowa),97,C#7,0.00948,0.00886,measured
+Steinway B (Iowa),98,D7,,0.00971,not measured or doubtful
+Steinway B (Iowa),99,D#7,0.0112,0.0106,measured
+Steinway B (Iowa),100,E7,0.0111,0.0117,measured
+Steinway B (Iowa),101,F7,,0.0128,not measured or doubtful
+Steinway B (Iowa),102,F#7,,0.014,not measured or doubtful
+Steinway B (Iowa),103,G7,,0.0154,not measured or doubtful
+Steinway B (Iowa),104,G#7,0.0161,0.0169,measured
+Steinway B (Iowa),105,A7,0.0176,0.0185,measured
+Steinway B (Iowa),106,A#7,,0.0203,not measured or doubtful
+Steinway B (Iowa),107,B7,0.0234,0.0222,measured
+Steinway B (Iowa),108,C8,,0.0244,not measured or doubtful
+Yamaha CP70,28,E1,0.00166,0.00171,measured
+Yamaha CP70,29,F1,0.00143,0.0015,measured
+Yamaha CP70,30,F#1,0.00143,0.00132,measured
+Yamaha CP70,31,G1,0.00116,0.00117,measured
+Yamaha CP70,32,G#1,0.00119,0.00103,measured
+Yamaha CP70,33,A1,0.00094,0.000916,measured
+Yamaha CP70,34,A#1,0.000955,0.000813,measured
+Yamaha CP70,35,B1,0.00075,0.000724,measured
+Yamaha CP70,36,C2,0.000668,0.000647,measured
+Yamaha CP70,37,C#2,0.000576,0.000581,measured
+Yamaha CP70,38,D2,0.000486,0.000524,measured
+Yamaha CP70,39,D#2,0.00041,0.000475,measured
+Yamaha CP70,40,E2,0.000368,0.000433,measured
+Yamaha CP70,41,F2,0.000322,0.000398,measured
+Yamaha CP70,42,F#2,0.000311,0.000369,measured
+Yamaha CP70,43,G2,0.000312,0.000345,measured
+Yamaha CP70,44,G#2,0.00034,0.000325,measured
+Yamaha CP70,45,A2,0.000316,0.00031,measured
+Yamaha CP70,46,A#2,0.000365,0.000299,measured
+Yamaha CP70,47,B2,0.000282,0.000291,measured
+Yamaha CP70,48,C3,0.000291,0.000287,measured
+Yamaha CP70,49,C#3,0.0003,0.000286,measured
+Yamaha CP70,50,D3,0.000284,0.000287,measured
+Yamaha CP70,51,D#3,0.000316,0.000291,measured
+Yamaha CP70,52,E3,0.000313,0.000298,measured
+Yamaha CP70,53,F3,0.000417,0.000308,measured
+Yamaha CP70,54,F#3,0.000382,0.00032,measured
+Yamaha CP70,55,G3,0.000387,0.000335,measured
+Yamaha CP70,56,G#3,0.000391,0.000352,measured
+Yamaha CP70,57,A3,0.000426,0.000371,measured
+Yamaha CP70,58,A#3,0.000434,0.000394,measured
+Yamaha CP70,59,B3,0.000399,0.000419,measured
+Yamaha CP70,60,C4,0.000487,0.000447,measured
+Yamaha CP70,61,C#4,0.000365,0.000477,measured
+Yamaha CP70,62,D4,0.000526,0.000511,measured
+Yamaha CP70,63,D#4,0.000571,0.000548,measured
+Yamaha CP70,64,E4,0.000636,0.000589,measured
+Yamaha CP70,65,F4,0.000515,0.000633,measured
+Yamaha CP70,66,F#4,0.000568,0.000681,measured
+Yamaha CP70,67,G4,0.000615,0.000733,measured
+Yamaha CP70,68,G#4,0.000749,0.000789,measured
+Yamaha CP70,69,A4,0.000787,0.000851,measured
+Yamaha CP70,70,A#4,0.000852,0.000917,measured
+Yamaha CP70,71,B4,0.000928,0.000989,measured
+Yamaha CP70,72,C5,0.000951,0.00107,measured
+Yamaha CP70,73,C#5,0.00108,0.00115,measured
+Yamaha CP70,74,D5,0.00113,0.00124,measured
+Yamaha CP70,75,D#5,0.00124,0.00134,measured
+Yamaha CP70,76,E5,0.00178,0.00145,measured
+Yamaha CP70,77,F5,0.00146,0.00156,measured
+Yamaha CP70,78,F#5,0.00148,0.00169,measured
+Yamaha CP70,79,G5,0.00162,0.00182,measured
+Yamaha CP70,80,G#5,0.00195,0.00197,measured
+Yamaha CP70,81,A5,,0.00212,not measured or doubtful
+Yamaha CP70,82,A#5,,0.00229,not measured or doubtful
+Yamaha CP70,83,B5,,0.00248,not measured or doubtful
+Yamaha CP70,84,C6,,0.00267,not measured or doubtful
+Yamaha CP70,85,C#6,,0.00289,not measured or doubtful
+Yamaha CP70,86,D6,0.0032,0.00312,measured
+Yamaha CP70,87,D#6,0.00322,0.00337,measured
+Yamaha CP70,88,E6,0.00442,0.00363,measured
+Yamaha CP70,89,F6,,0.00393,not measured or doubtful
+Yamaha CP70,90,F#6,,0.00424,not measured or doubtful
+Yamaha CP70,91,G6,,0.00458,not measured or doubtful
+Yamaha CP70,92,G#6,,0.00494,not measured or doubtful
+Yamaha CP70,93,A6,,0.00534,not measured or doubtful
+Yamaha CP70,94,A#6,,0.00576,not measured or doubtful
+Yamaha CP70,95,B6,,0.00623,not measured or doubtful
+Yamaha CP70,96,C7,,0.00672,not measured or doubtful
+Yamaha CP70,97,C#7,,0.00726,not measured or doubtful
+Yamaha CP70,98,D7,,0.00784,not measured or doubtful
+Yamaha CP70,99,D#7,,0.00847,not measured or doubtful
+Yamaha CP70,100,E7,,0.00914,not measured or doubtful
+Henry F. Miller spinet,21,A0,0.000762,0.000654,measured
+Henry F. Miller spinet,22,A#0,0.000698,0.000628,measured
+Henry F. Miller spinet,23,B0,0.000667,0.000602,measured
+Henry F. Miller spinet,24,C1,0.000626,0.000578,measured
+Henry F. Miller spinet,25,C#1,0.000521,0.000554,measured
+Henry F. Miller spinet,26,D1,0.000503,0.000532,measured
+Henry F. Miller spinet,27,D#1,0.000513,0.000511,measured
+Henry F. Miller spinet,28,E1,0.00048,0.00049,measured
+Henry F. Miller spinet,29,F1,0.000533,0.000471,measured
+Henry F. Miller spinet,30,F#1,0.000396,0.000453,measured
+Henry F. Miller spinet,31,G1,0.000386,0.000435,measured
+Henry F. Miller spinet,32,G#1,0.000359,0.000419,measured
+Henry F. Miller spinet,33,A1,0.000365,0.000403,measured
+Henry F. Miller spinet,34,A#1,0.000407,0.000388,measured
+Henry F. Miller spinet,35,B1,0.000403,0.000374,measured
+Henry F. Miller spinet,36,C2,0.000362,0.00036,measured
+Henry F. Miller spinet,37,C#2,0.000297,0.000347,measured
+Henry F. Miller spinet,38,D2,0.000295,0.000336,measured
+Henry F. Miller spinet,39,D#2,0.000272,0.000324,measured
+Henry F. Miller spinet,40,E2,0.000279,0.000314,measured
+Henry F. Miller spinet,41,F2,0.000263,0.000304,measured
+Henry F. Miller spinet,42,F#2,0.000322,0.000295,measured
+Henry F. Miller spinet,43,G2,0.000438,0.000287,measured
+Henry F. Miller spinet,44,G#2,0.000289,0.000279,measured
+Henry F. Miller spinet,45,A2,0.000274,0.000273,measured
+Henry F. Miller spinet,46,A#2,0.000289,0.000266,measured
+Henry F. Miller spinet,47,B2,0.000292,0.000261,measured
+Henry F. Miller spinet,48,C3,0.000289,0.000256,measured
+Henry F. Miller spinet,49,C#3,0.000253,0.000252,measured
+Henry F. Miller spinet,50,D3,0.00026,0.000249,measured
+Henry F. Miller spinet,51,D#3,0.000248,0.000247,measured
+Henry F. Miller spinet,52,E3,0.000246,0.000245,measured
+Henry F. Miller spinet,53,F3,0.000651,0.000623,measured
+Henry F. Miller spinet,54,F#3,0.000642,0.000623,measured
+Henry F. Miller spinet,55,G3,0.000685,0.000626,measured
+Henry F. Miller spinet,56,G#3,0.000708,0.000631,measured
+Henry F. Miller spinet,57,A3,0.000665,0.000638,measured
+Henry F. Miller spinet,58,A#3,0.000595,0.000648,measured
+Henry F. Miller spinet,59,B3,0.000655,0.000661,measured
+Henry F. Miller spinet,60,C4,0.000628,0.000677,measured
+Henry F. Miller spinet,61,C#4,0.000672,0.000696,measured
+Henry F. Miller spinet,62,D4,0.000667,0.000719,measured
+Henry F. Miller spinet,63,D#4,0.000746,0.000745,measured
+Henry F. Miller spinet,64,E4,0.00074,0.000774,measured
+Henry F. Miller spinet,65,F4,0.000806,0.000808,measured
+Henry F. Miller spinet,66,F#4,0.0008,0.000847,measured
+Henry F. Miller spinet,67,G4,0.000947,0.00089,measured
+Henry F. Miller spinet,68,G#4,0.000811,0.000938,measured
+Henry F. Miller spinet,69,A4,0.00103,0.000991,measured
+Henry F. Miller spinet,70,A#4,0.00104,0.00105,measured
+Henry F. Miller spinet,71,B4,0.00129,0.00112,measured
+Henry F. Miller spinet,72,C5,0.00118,0.00119,measured
+Henry F. Miller spinet,73,C#5,0.00154,0.00127,measured
+Henry F. Miller spinet,74,D5,0.00132,0.00136,measured
+Henry F. Miller spinet,75,D#5,0.00136,0.00145,measured
+Henry F. Miller spinet,76,E5,0.00147,0.00156,measured
+Henry F. Miller spinet,77,F5,0.00151,0.00168,measured
+Henry F. Miller spinet,78,F#5,0.00198,0.0018,measured
+Henry F. Miller spinet,79,G5,0.00214,0.00194,measured
+Henry F. Miller spinet,80,G#5,0.00202,0.0021,measured
+Henry F. Miller spinet,81,A5,0.00226,0.00226,measured
+Henry F. Miller spinet,82,A#5,0.00237,0.00245,measured
+Henry F. Miller spinet,83,B5,0.00264,0.00264,measured
+Henry F. Miller spinet,84,C6,,0.00286,not measured or doubtful
+Henry F. Miller spinet,85,C#6,0.00218,0.0031,measured
+Henry F. Miller spinet,86,D6,0.00344,0.00335,measured
+Henry F. Miller spinet,87,D#6,,0.00364,not measured or doubtful
+Henry F. Miller spinet,88,E6,,0.00394,not measured or doubtful
+Henry F. Miller spinet,89,F6,,0.00427,not measured or doubtful
+Henry F. Miller spinet,90,F#6,,0.00464,not measured or doubtful
+Henry F. Miller spinet,91,G6,,0.00503,not measured or doubtful
+Henry F. Miller spinet,92,G#6,,0.00546,not measured or doubtful
+Henry F. Miller spinet,93,A6,,0.00593,not measured or doubtful
+Henry F. Miller spinet,94,A#6,,0.00644,not measured or doubtful
+Henry F. Miller spinet,95,B6,,0.007,not measured or doubtful
+Henry F. Miller spinet,96,C7,,0.0076,not measured or doubtful
+Henry F. Miller spinet,97,C#7,,0.00826,not measured or doubtful
+Henry F. Miller spinet,98,D7,,0.00897,not measured or doubtful
+Henry F. Miller spinet,99,D#7,,0.00975,not measured or doubtful
+Henry F. Miller spinet,100,E7,,0.0106,not measured or doubtful
+Henry F. Miller spinet,101,F7,,0.0115,not measured or doubtful
+Henry F. Miller spinet,102,F#7,,0.0125,not measured or doubtful
+Henry F. Miller spinet,103,G7,,0.0136,not measured or doubtful
+Henry F. Miller spinet,104,G#7,,0.0148,not measured or doubtful
+Henry F. Miller spinet,105,A7,,0.0161,not measured or doubtful
+Henry F. Miller spinet,106,A#7,,0.0175,not measured or doubtful
+Henry F. Miller spinet,107,B7,,0.019,not measured or doubtful
+Kawai K18 upright,21,A0,,0.00035,not measured or doubtful
+Kawai K18 upright,24,C1,0.000323,0.000298,measured
+Kawai K18 upright,27,D#1,0.000255,0.000256,measured
+Kawai K18 upright,30,F#1,0.000223,0.000221,measured
+Kawai K18 upright,33,A1,0.000191,0.000194,measured
+Kawai K18 upright,36,C2,0.000144,0.000173,measured
+Kawai K18 upright,39,D#2,0.000154,0.000159,measured
+Kawai K18 upright,42,F#2,0.000149,0.000152,measured
+Kawai K18 upright,45,A2,0.000165,0.000151,measured
+Kawai K18 upright,48,C3,0.000165,0.000157,measured
+Kawai K18 upright,51,D#3,0.000182,0.000172,measured
+Kawai K18 upright,54,F#3,0.000165,0.000198,measured
+Kawai K18 upright,57,A3,0.000298,0.000237,measured
+Kawai K18 upright,60,C4,0.000329,0.000292,measured
+Kawai K18 upright,63,D#4,0.000361,0.000368,measured
+Kawai K18 upright,66,F#4,0.000453,0.000471,measured
+Kawai K18 upright,69,A4,0.000609,0.00061,measured
+Kawai K18 upright,72,C5,0.00075,0.000796,measured
+Kawai K18 upright,75,D#5,0.000935,0.00104,measured
+Kawai K18 upright,78,F#5,0.00124,0.00137,measured
+Kawai K18 upright,81,A5,0.00156,0.00181,measured
+Kawai K18 upright,84,C6,0.00263,0.00238,measured
+Kawai K18 upright,87,D#6,,0.00315,not measured or doubtful
+Kawai K18 upright,90,F#6,,0.00416,not measured or doubtful
+Kawai K18 upright,93,A6,,0.00549,not measured or doubtful
+Kawai K18 upright,96,C7,,0.00726,not measured or doubtful
+Kawai K18 upright,99,D#7,,0.00959,not measured or doubtful
+Kawai K18 upright,102,F#7,,0.0127,not measured or doubtful
+Kawai K18 upright,105,A7,,0.0168,not measured or doubtful
+Kawai K18 upright,108,C8,,0.0222,not measured or doubtful
+Sampled piano,21,A0,0.000104,0.000124,measured
+Sampled piano,22,A#0,9.95e-05,0.000111,measured
+Sampled piano,23,B0,0.000102,0.0001,measured
+Sampled piano,24,C1,0.000101,9.07e-05,measured
+Sampled piano,25,C#1,0.000102,8.26e-05,measured
+Sampled piano,26,D1,7.08e-05,7.57e-05,measured
+Sampled piano,27,D#1,7.02e-05,7e-05,measured
+Sampled piano,28,E1,7.02e-05,6.54e-05,measured
+Sampled piano,29,F1,7.02e-05,6.17e-05,measured
+Sampled piano,30,F#1,5.92e-05,5.88e-05,measured
+Sampled piano,31,G1,5.96e-05,5.67e-05,measured
+Sampled piano,32,G#1,6e-05,5.53e-05,measured
+Sampled piano,33,A1,5.99e-05,5.46e-05,measured
+Sampled piano,34,A#1,4.98e-05,5.45e-05,measured
+Sampled piano,35,B1,5.01e-05,5.51e-05,measured
+Sampled piano,36,C2,4.89e-05,5.62e-05,measured
+Sampled piano,37,C#2,4.8e-05,5.78e-05,measured
+Sampled piano,38,D2,4.78e-05,6.01e-05,measured
+Sampled piano,39,D#2,5.02e-05,6.28e-05,measured
+Sampled piano,40,E2,4.88e-05,6.62e-05,measured
+Sampled piano,41,F2,9.24e-05,7.01e-05,measured
+Sampled piano,42,F#2,9.26e-05,7.46e-05,measured
+Sampled piano,43,G2,9.31e-05,7.96e-05,measured
+Sampled piano,44,G#2,9.36e-05,8.54e-05,measured
+Sampled piano,45,A2,9.29e-05,9.18e-05,measured
+Sampled piano,46,A#2,9.43e-05,9.89e-05,measured
+Sampled piano,47,B2,9.54e-05,0.000107,measured
+Sampled piano,48,C3,0.000132,0.000115,measured
+Sampled piano,49,C#3,0.00013,0.000125,measured
+Sampled piano,50,D3,0.000132,0.000135,measured
+Sampled piano,51,D#3,0.000132,0.000147,measured
+Sampled piano,52,E3,0.000132,0.000159,measured
+Sampled piano,53,F3,0.000131,0.000173,measured
+Sampled piano,54,F#3,0.00029,0.000188,measured
+Sampled piano,55,G3,0.000293,0.000204,measured
+Sampled piano,56,G#3,0.000292,0.000222,measured
+Sampled piano,57,A3,0.000291,0.000241,measured
+Sampled piano,58,A#3,0.000291,0.000262,measured
+Sampled piano,59,B3,0.000296,0.000285,measured
+Sampled piano,60,C4,0.000368,0.00031,measured
+Sampled piano,61,C#4,0.000352,0.000337,measured
+Sampled piano,62,D4,0.000346,0.000367,measured
+Sampled piano,63,D#4,0.000346,0.000399,measured
+Sampled piano,64,E4,0.000502,0.000434,measured
+Sampled piano,65,F4,0.000482,0.000472,measured
+Sampled piano,66,F#4,0.000485,0.000514,measured
+Sampled piano,67,G4,0.000473,0.000559,measured
+Sampled piano,68,G#4,0.000721,0.000609,measured
+Sampled piano,69,A4,0.000719,0.000662,measured
+Sampled piano,70,A#4,0.000714,0.000721,measured
+Sampled piano,71,B4,0.000716,0.000784,measured
+Sampled piano,72,C5,0.000874,0.000853,measured
+Sampled piano,73,C#5,0.000903,0.000929,measured
+Sampled piano,74,D5,0.000902,0.00101,measured
+Sampled piano,75,D#5,0.000913,0.0011,measured
+Sampled piano,76,E5,0.000885,0.0012,measured
+Sampled piano,77,F5,0.000883,0.0013,measured
+Sampled piano,78,F#5,0.000891,0.00142,measured
+Sampled piano,79,G5,0.00202,0.00154,measured
+Sampled piano,80,G#5,0.00204,0.00168,measured
+Sampled piano,81,A5,0.00204,0.00183,measured
+Sampled piano,82,A#5,0.00198,0.00199,measured
+Sampled piano,83,B5,0.00204,0.00216,measured
+Sampled piano,84,C6,0.00216,0.00235,measured
+Sampled piano,85,C#6,0.00189,0.00256,measured
+Sampled piano,86,D6,0.00332,0.00279,measured
+Sampled piano,87,D#6,0.00332,0.00303,measured
+Sampled piano,88,E6,0.00332,0.0033,measured
+Sampled piano,89,F6,0.00332,0.00359,measured
+Sampled piano,90,F#6,0.00332,0.00391,measured
+Sampled piano,91,G6,0.00331,0.00425,measured
+Sampled piano,92,G#6,,0.00463,not measured or doubtful
+Sampled piano,93,A6,,0.00504,not measured or doubtful
+Sampled piano,94,A#6,,0.00548,not measured or doubtful
+Sampled piano,95,B6,,0.00596,not measured or doubtful
+Sampled piano,96,C7,,0.00649,not measured or doubtful
+Sampled piano,97,C#7,,0.00706,not measured or doubtful
+Sampled piano,98,D7,,0.00768,not measured or doubtful
+Sampled piano,99,D#7,,0.00836,not measured or doubtful
+Sampled piano,100,E7,,0.0091,not measured or doubtful
+Sampled piano,101,F7,,0.0099,not measured or doubtful
+Sampled piano,102,F#7,,0.0108,not measured or doubtful
+Sampled piano,103,G7,,0.0117,not measured or doubtful
+Sampled piano,104,G#7,,0.0128,not measured or doubtful
+Sampled piano,105,A7,,0.0139,not measured or doubtful
+Sampled piano,106,A#7,,0.0151,not measured or doubtful
+Sampled piano,107,B7,,0.0164,not measured or doubtful
+Sampled piano,108,C8,,0.0179,not measured or doubtful
+Steinway grand (Iowa),22,A#0,,0.000187,not measured or doubtful
+Steinway grand (Iowa),23,B0,,0.000178,not measured or doubtful
+Steinway grand (Iowa),24,C1,,0.00017,not measured or doubtful
+Steinway grand (Iowa),25,C#1,0.000189,0.000162,measured
+Steinway grand (Iowa),26,D1,0.000158,0.000155,measured
+Steinway grand (Iowa),27,D#1,0.000141,0.000148,measured
+Steinway grand (Iowa),28,E1,0.000141,0.000142,measured
+Steinway grand (Iowa),29,F1,0.000121,0.000137,measured
+Steinway grand (Iowa),30,F#1,0.000117,0.000132,measured
+Steinway grand (Iowa),31,G1,0.000107,0.000127,measured
+Steinway grand (Iowa),32,G#1,0.000115,0.000123,measured
+Steinway grand (Iowa),33,A1,0.000117,0.00012,measured
+Steinway grand (Iowa),34,A#1,0.000119,0.000117,measured
+Steinway grand (Iowa),35,B1,0.000127,0.000115,measured
+Steinway grand (Iowa),36,C2,0.00013,0.000113,measured
+Steinway grand (Iowa),37,C#2,0.000116,0.000111,measured
+Steinway grand (Iowa),38,D2,0.000125,0.000111,measured
+Steinway grand (Iowa),39,D#2,0.000119,0.00011,measured
+Steinway grand (Iowa),40,E2,0.000112,0.000111,measured
+Steinway grand (Iowa),41,F2,0.000149,0.000112,measured
+Steinway grand (Iowa),42,F#2,0.000143,0.000113,measured
+Steinway grand (Iowa),43,G2,0.000125,0.000116,measured
+Steinway grand (Iowa),44,G#2,0.000123,0.000118,measured
+Steinway grand (Iowa),45,A2,0.000124,0.000122,measured
+Steinway grand (Iowa),46,A#2,0.00012,0.000126,measured
+Steinway grand (Iowa),47,B2,0.000119,0.000132,measured
+Steinway grand (Iowa),48,C3,0.000115,0.000138,measured
+Steinway grand (Iowa),49,C#3,0.000125,0.000145,measured
+Steinway grand (Iowa),50,D3,0.000133,0.000153,measured
+Steinway grand (Iowa),51,D#3,0.00014,0.000162,measured
+Steinway grand (Iowa),52,E3,0.000155,0.000173,measured
+Steinway grand (Iowa),53,F3,0.000175,0.000185,measured
+Steinway grand (Iowa),54,F#3,0.000187,0.000198,measured
+Steinway grand (Iowa),55,G3,0.000204,0.000212,measured
+Steinway grand (Iowa),56,G#3,0.000213,0.000229,measured
+Steinway grand (Iowa),57,A3,0.00023,0.000247,measured
+Steinway grand (Iowa),58,A#3,0.000254,0.000267,measured
+Steinway grand (Iowa),59,B3,0.000286,0.000289,measured
+Steinway grand (Iowa),60,C4,0.000309,0.000314,measured
+Steinway grand (Iowa),61,C#4,0.00035,0.000341,measured
+Steinway grand (Iowa),62,D4,0.000391,0.000371,measured
+Steinway grand (Iowa),63,D#4,0.000428,0.000404,measured
+Steinway grand (Iowa),64,E4,0.00048,0.00044,measured
+Steinway grand (Iowa),65,F4,0.000537,0.00048,measured
+Steinway grand (Iowa),66,F#4,0.000582,0.000524,measured
+Steinway grand (Iowa),67,G4,0.000673,0.000572,measured
+Steinway grand (Iowa),68,G#4,0.00068,0.000626,measured
+Steinway grand (Iowa),69,A4,0.000774,0.000684,measured
+Steinway grand (Iowa),70,A#4,0.000774,0.000748,measured
+Steinway grand (Iowa),71,B4,0.000875,0.000818,measured
+Steinway grand (Iowa),72,C5,0.00107,0.000896,measured
+Steinway grand (Iowa),73,C#5,0.001,0.00098,measured
+Steinway grand (Iowa),74,D5,0.00111,0.00107,measured
+Steinway grand (Iowa),75,D#5,0.00118,0.00118,measured
+Steinway grand (Iowa),76,E5,0.00124,0.00129,measured
+Steinway grand (Iowa),77,F5,0.0013,0.00141,measured
+Steinway grand (Iowa),78,F#5,0.00157,0.00155,measured
+Steinway grand (Iowa),79,G5,0.00158,0.00169,measured
+Steinway grand (Iowa),80,G#5,0.00162,0.00186,measured
+Steinway grand (Iowa),81,A5,0.00192,0.00203,measured
+Steinway grand (Iowa),82,A#5,0.00221,0.00223,measured
+Steinway grand (Iowa),83,B5,0.0025,0.00244,measured
+Steinway grand (Iowa),84,C6,0.00268,0.00268,measured
+Steinway grand (Iowa),85,C#6,0.00278,0.00294,measured
+Steinway grand (Iowa),86,D6,0.00307,0.00322,measured
+Steinway grand (Iowa),87,D#6,0.00371,0.00353,measured
+Steinway grand (Iowa),88,E6,0.00362,0.00387,measured
+Steinway grand (Iowa),89,F6,,0.00424,not measured or doubtful
+Steinway grand (Iowa),90,F#6,0.00487,0.00465,measured
+Steinway grand (Iowa),91,G6,,0.0051,not measured or doubtful
+Steinway grand (Iowa),92,G#6,,0.00559,not measured or doubtful
+Steinway grand (Iowa),93,A6,,0.00613,not measured or doubtful
+Steinway grand (Iowa),94,A#6,,0.00672,not measured or doubtful
+Steinway grand (Iowa),95,B6,,0.00737,not measured or doubtful
+Steinway grand (Iowa),96,C7,,0.00808,not measured or doubtful
+Steinway grand (Iowa),97,C#7,,0.00886,not measured or doubtful
+Steinway grand (Iowa),98,D7,,0.00971,not measured or doubtful
+Steinway grand (Iowa),99,D#7,,0.0106,not measured or doubtful
+Steinway grand (Iowa),100,E7,,0.0117,not measured or doubtful
+Steinway grand (Iowa),101,F7,,0.0128,not measured or doubtful
+Steinway grand (Iowa),102,F#7,,0.014,not measured or doubtful
+Steinway grand (Iowa),103,G7,,0.0154,not measured or doubtful
+Steinway grand (Iowa),104,G#7,,0.0169,not measured or doubtful
+Steinway grand (Iowa),105,A7,,0.0185,not measured or doubtful
+Steinway grand (Iowa),106,A#7,,0.0203,not measured or doubtful
+Steinway grand (Iowa),107,B7,,0.0222,not measured or doubtful
+Steinway grand (Iowa),108,C8,,0.0244,not measured or doubtful
+Steinway grand (RWC),21,A0,,0.000131,not measured or doubtful
+Steinway grand (RWC),22,A#0,,0.000116,not measured or doubtful
+Steinway grand (RWC),23,B0,0.000108,0.000103,measured
+Steinway grand (RWC),24,C1,8.83e-05,9.23e-05,measured
+Steinway grand (RWC),25,C#1,8.72e-05,8.31e-05,measured
+Steinway grand (RWC),26,D1,6.73e-05,7.52e-05,measured
+Steinway grand (RWC),27,D#1,6.86e-05,6.87e-05,measured
+Steinway grand (RWC),28,E1,6.7e-05,6.33e-05,measured
+Steinway grand (RWC),29,F1,6.08e-05,5.9e-05,measured
+Steinway grand (RWC),30,F#1,6.01e-05,5.55e-05,measured
+Steinway grand (RWC),31,G1,5.25e-05,5.3e-05,measured
+Steinway grand (RWC),32,G#1,4.83e-05,5.11e-05,measured
+Steinway grand (RWC),33,A1,4.4e-05,5.01e-05,measured
+Steinway grand (RWC),34,A#1,4.71e-05,4.96e-05,measured
+Steinway grand (RWC),35,B1,5.61e-05,4.99e-05,measured
+Steinway grand (RWC),36,C2,4.68e-05,5.07e-05,measured
+Steinway grand (RWC),37,C#2,5.19e-05,5.21e-05,measured
+Steinway grand (RWC),38,D2,5.59e-05,5.41e-05,measured
+Steinway grand (RWC),39,D#2,5.96e-05,5.67e-05,measured
+Steinway grand (RWC),40,E2,6.34e-05,5.99e-05,measured
+Steinway grand (RWC),41,F2,6.48e-05,6.37e-05,measured
+Steinway grand (RWC),42,F#2,7.01e-05,6.81e-05,measured
+Steinway grand (RWC),43,G2,7.8e-05,7.32e-05,measured
+Steinway grand (RWC),44,G#2,8.3e-05,7.9e-05,measured
+Steinway grand (RWC),45,A2,8.13e-05,8.55e-05,measured
+Steinway grand (RWC),46,A#2,8.81e-05,9.27e-05,measured
+Steinway grand (RWC),47,B2,9.6e-05,0.000101,measured
+Steinway grand (RWC),48,C3,0.000107,0.00011,measured
+Steinway grand (RWC),49,C#3,0.000118,0.00012,measured
+Steinway grand (RWC),50,D3,0.000132,0.000131,measured
+Steinway grand (RWC),51,D#3,0.000133,0.000143,measured
+Steinway grand (RWC),52,E3,0.000151,0.000156,measured
+Steinway grand (RWC),53,F3,0.000172,0.000171,measured
+Steinway grand (RWC),54,F#3,0.000191,0.000187,measured
+Steinway grand (RWC),55,G3,0.000219,0.000205,measured
+Steinway grand (RWC),56,G#3,0.000238,0.000225,measured
+Steinway grand (RWC),57,A3,0.000272,0.000246,measured
+Steinway grand (RWC),58,A#3,0.000269,0.00027,measured
+Steinway grand (RWC),59,B3,0.000288,0.000296,measured
+Steinway grand (RWC),60,C4,0.000322,0.000325,measured
+Steinway grand (RWC),61,C#4,0.00035,0.000356,measured
+Steinway grand (RWC),62,D4,0.000382,0.00039,measured
+Steinway grand (RWC),63,D#4,0.000423,0.000428,measured
+Steinway grand (RWC),64,E4,0.000427,0.000469,measured
+Steinway grand (RWC),65,F4,0.000484,0.000515,measured
+Steinway grand (RWC),66,F#4,0.000524,0.000565,measured
+Steinway grand (RWC),67,G4,0.000598,0.000619,measured
+Steinway grand (RWC),68,G#4,0.000676,0.000679,measured
+Steinway grand (RWC),69,A4,0.000743,0.000745,measured
+Steinway grand (RWC),70,A#4,0.000812,0.000817,measured
+Steinway grand (RWC),71,B4,0.000891,0.000896,measured
+Steinway grand (RWC),72,C5,0.000979,0.000983,measured
+Steinway grand (RWC),73,C#5,0.00105,0.00108,measured
+Steinway grand (RWC),74,D5,0.00122,0.00118,measured
+Steinway grand (RWC),75,D#5,0.00133,0.0013,measured
+Steinway grand (RWC),76,E5,0.00145,0.00142,measured
+Steinway grand (RWC),77,F5,0.00161,0.00156,measured
+Steinway grand (RWC),78,F#5,0.00167,0.00171,measured
+Steinway grand (RWC),79,G5,0.00178,0.00188,measured
+Steinway grand (RWC),80,G#5,0.00201,0.00206,measured
+Steinway grand (RWC),81,A5,0.00212,0.00226,measured
+Steinway grand (RWC),82,A#5,0.00283,0.00248,measured
+Steinway grand (RWC),83,B5,0.00274,0.00272,measured
+Steinway grand (RWC),84,C6,0.00347,0.00298,measured
+Steinway grand (RWC),85,C#6,0.00352,0.00327,measured
+Steinway grand (RWC),86,D6,0.00365,0.00358,measured
+Steinway grand (RWC),87,D#6,0.00418,0.00393,measured
+Steinway grand (RWC),88,E6,0.00454,0.00431,measured
+Steinway grand (RWC),89,F6,0.0053,0.00473,measured
+Steinway grand (RWC),90,F#6,0.00601,0.00519,measured
+Steinway grand (RWC),91,G6,0.00645,0.00569,measured
+Steinway grand (RWC),92,G#6,0.00626,0.00624,measured
+Steinway grand (RWC),93,A6,,0.00685,not measured or doubtful
+Steinway grand (RWC),94,A#6,,0.00751,not measured or doubtful
+Steinway grand (RWC),95,B6,,0.00824,not measured or doubtful
+Steinway grand (RWC),96,C7,,0.00903,not measured or doubtful
+Steinway grand (RWC),97,C#7,,0.00991,not measured or doubtful
+Steinway grand (RWC),98,D7,,0.0109,not measured or doubtful
+Steinway grand (RWC),99,D#7,,0.0119,not measured or doubtful
+Steinway grand (RWC),100,E7,,0.0131,not measured or doubtful
+Steinway grand (RWC),101,F7,,0.0143,not measured or doubtful
+Steinway grand (RWC),102,F#7,,0.0157,not measured or doubtful
+Steinway grand (RWC),103,G7,,0.0173,not measured or doubtful
+Steinway grand (RWC),104,G#7,,0.0189,not measured or doubtful
+Steinway grand (RWC),105,A7,,0.0208,not measured or doubtful
+Steinway grand (RWC),106,A#7,,0.0228,not measured or doubtful
+Steinway grand (RWC),107,B7,,0.025,not measured or doubtful
+Steinway grand (RWC),108,C8,,0.0274,not measured or doubtful
+Bösendorfer grand (RWC),21,A0,6.2e-05,6.01e-05,measured
+Bösendorfer grand (RWC),22,A#0,5.37e-05,5.81e-05,measured
+Bösendorfer grand (RWC),23,B0,5.14e-05,5.63e-05,measured
+Bösendorfer grand (RWC),24,C1,4.92e-05,5.46e-05,measured
+Bösendorfer grand (RWC),25,C#1,5.08e-05,5.3e-05,measured
+Bösendorfer grand (RWC),26,D1,4.78e-05,5.15e-05,measured
+Bösendorfer grand (RWC),27,D#1,4.27e-05,5.02e-05,measured
+Bösendorfer grand (RWC),28,E1,5.56e-05,4.9e-05,measured
+Bösendorfer grand (RWC),29,F1,5.43e-05,4.8e-05,measured
+Bösendorfer grand (RWC),30,F#1,5.4e-05,4.71e-05,measured
+Bösendorfer grand (RWC),31,G1,5.35e-05,4.63e-05,measured
+Bösendorfer grand (RWC),32,G#1,4.61e-05,4.57e-05,measured
+Bösendorfer grand (RWC),33,A1,5.25e-05,4.52e-05,measured
+Bösendorfer grand (RWC),34,A#1,4.14e-05,4.49e-05,measured
+Bösendorfer grand (RWC),35,B1,4.41e-05,4.48e-05,measured
+Bösendorfer grand (RWC),36,C2,4.35e-05,4.48e-05,measured
+Bösendorfer grand (RWC),37,C#2,4.4e-05,4.51e-05,measured
+Bösendorfer grand (RWC),38,D2,0.000115,8.25e-05,measured
+Bösendorfer grand (RWC),39,D#2,0.000107,8.37e-05,measured
+Bösendorfer grand (RWC),40,E2,0.0001,8.53e-05,measured
+Bösendorfer grand (RWC),41,F2,9.61e-05,8.73e-05,measured
+Bösendorfer grand (RWC),42,F#2,9.48e-05,8.98e-05,measured
+Bösendorfer grand (RWC),43,G2,9.26e-05,9.28e-05,measured
+Bösendorfer grand (RWC),44,G#2,9.45e-05,9.64e-05,measured
+Bösendorfer grand (RWC),45,A2,9.27e-05,0.000101,measured
+Bösendorfer grand (RWC),46,A#2,9.48e-05,0.000105,measured
+Bösendorfer grand (RWC),47,B2,9.59e-05,0.000111,measured
+Bösendorfer grand (RWC),48,C3,0.000103,0.000117,measured
+Bösendorfer grand (RWC),49,C#3,0.000106,0.000124,measured
+Bösendorfer grand (RWC),50,D3,0.000114,0.000132,measured
+Bösendorfer grand (RWC),51,D#3,0.000126,0.000141,measured
+Bösendorfer grand (RWC),52,E3,0.000131,0.000151,measured
+Bösendorfer grand (RWC),53,F3,0.000146,0.000163,measured
+Bösendorfer grand (RWC),54,F#3,0.000158,0.000175,measured
+Bösendorfer grand (RWC),55,G3,0.00016,0.00019,measured
+Bösendorfer grand (RWC),56,G#3,0.000182,0.000205,measured
+Bösendorfer grand (RWC),57,A3,0.000257,0.000223,measured
+Bösendorfer grand (RWC),58,A#3,0.000265,0.000242,measured
+Bösendorfer grand (RWC),59,B3,0.000289,0.000263,measured
+Bösendorfer grand (RWC),60,C4,0.000316,0.000287,measured
+Bösendorfer grand (RWC),61,C#4,0.000347,0.000313,measured
+Bösendorfer grand (RWC),62,D4,0.000358,0.000342,measured
+Bösendorfer grand (RWC),63,D#4,0.000409,0.000374,measured
+Bösendorfer grand (RWC),64,E4,0.000395,0.00041,measured
+Bösendorfer grand (RWC),65,F4,0.000445,0.000449,measured
+Bösendorfer grand (RWC),66,F#4,0.000475,0.000492,measured
+Bösendorfer grand (RWC),67,G4,0.000553,0.00054,measured
+Bösendorfer grand (RWC),68,G#4,0.000631,0.000592,measured
+Bösendorfer grand (RWC),69,A4,0.000667,0.00065,measured
+Bösendorfer grand (RWC),70,A#4,0.000746,0.000714,measured
+Bösendorfer grand (RWC),71,B4,0.000831,0.000785,measured
+Bösendorfer grand (RWC),72,C5,0.000873,0.000863,measured
+Bösendorfer grand (RWC),73,C#5,0.000942,0.000948,measured
+Bösendorfer grand (RWC),74,D5,0.0013,0.00104,measured
+Bösendorfer grand (RWC),75,D#5,0.00124,0.00115,measured
+Bösendorfer grand (RWC),76,E5,0.00136,0.00126,measured
+Bösendorfer grand (RWC),77,F5,0.00148,0.00139,measured
+Bösendorfer grand (RWC),78,F#5,0.00154,0.00153,measured
+Bösendorfer grand (RWC),79,G5,0.00179,0.00168,measured
+Bösendorfer grand (RWC),80,G#5,0.00191,0.00185,measured
+Bösendorfer grand (RWC),81,A5,0.00225,0.00204,measured
+Bösendorfer grand (RWC),82,A#5,0.00217,0.00224,measured
+Bösendorfer grand (RWC),83,B5,0.00257,0.00247,measured
+Bösendorfer grand (RWC),84,C6,0.00254,0.00272,measured
+Bösendorfer grand (RWC),85,C#6,0.003,0.00299,measured
+Bösendorfer grand (RWC),86,D6,0.00319,0.0033,measured
+Bösendorfer grand (RWC),87,D#6,0.00305,0.00363,measured
+Bösendorfer grand (RWC),88,E6,0.00396,0.004,measured
+Bösendorfer grand (RWC),89,F6,0.00405,0.0044,measured
+Bösendorfer grand (RWC),90,F#6,0.00466,0.00484,measured
+Bösendorfer grand (RWC),91,G6,0.00619,0.00534,measured
+Bösendorfer grand (RWC),92,G#6,0.00569,0.00588,measured
+Bösendorfer grand (RWC),93,A6,0.00741,0.00647,measured
+Bösendorfer grand (RWC),94,A#6,0.00728,0.00713,measured
+Bösendorfer grand (RWC),95,B6,0.00834,0.00785,measured
+Bösendorfer grand (RWC),96,C7,0.00884,0.00864,measured
+Bösendorfer grand (RWC),97,C#7,0.00914,0.00952,measured
+Bösendorfer grand (RWC),98,D7,0.00969,0.0105,measured
+Bösendorfer grand (RWC),99,D#7,0.00859,0.0115,measured
+Bösendorfer grand (RWC),100,E7,,0.0127,not measured or doubtful
+Bösendorfer grand (RWC),101,F7,,0.014,not measured or doubtful
+Bösendorfer grand (RWC),102,F#7,,0.0154,not measured or doubtful
+Bösendorfer grand (RWC),103,G7,,0.017,not measured or doubtful
+Bösendorfer grand (RWC),104,G#7,,0.0187,not measured or doubtful
+Bösendorfer grand (RWC),105,A7,,0.0206,not measured or doubtful
+Bösendorfer grand (RWC),106,A#7,,0.0227,not measured or doubtful
+Bösendorfer grand (RWC),107,B7,,0.025,not measured or doubtful
+Bösendorfer grand (RWC),108,C8,,0.0275,not measured or doubtful
+Yamaha grand (RWC),21,A0,0.000225,0.000229,measured
+Yamaha grand (RWC),22,A#0,0.000213,0.000212,measured
+Yamaha grand (RWC),23,B0,0.00021,0.000196,measured
+Yamaha grand (RWC),24,C1,0.000171,0.000182,measured
+Yamaha grand (RWC),25,C#1,0.00017,0.000169,measured
+Yamaha grand (RWC),26,D1,0.000167,0.000158,measured
+Yamaha grand (RWC),27,D#1,0.00015,0.000147,measured
+Yamaha grand (RWC),28,E1,0.000146,0.000138,measured
+Yamaha grand (RWC),29,F1,0.000128,0.000129,measured
+Yamaha grand (RWC),30,F#1,0.000127,0.000122,measured
+Yamaha grand (RWC),31,G1,9.96e-05,0.000116,measured
+Yamaha grand (RWC),32,G#1,0.000102,0.00011,measured
+Yamaha grand (RWC),33,A1,9.95e-05,0.000105,measured
+Yamaha grand (RWC),34,A#1,9.74e-05,0.000101,measured
+Yamaha grand (RWC),35,B1,9.57e-05,9.82e-05,measured
+Yamaha grand (RWC),36,C2,9.08e-05,9.58e-05,measured
+Yamaha grand (RWC),37,C#2,8.87e-05,9.41e-05,measured
+Yamaha grand (RWC),38,D2,9.91e-05,9.32e-05,measured
+Yamaha grand (RWC),39,D#2,0.000101,9.3e-05,measured
+Yamaha grand (RWC),40,E2,9.75e-05,9.35e-05,measured
+Yamaha grand (RWC),41,F2,0.000109,9.48e-05,measured
+Yamaha grand (RWC),42,F#2,0.000113,9.69e-05,measured
+Yamaha grand (RWC),43,G2,0.000106,9.98e-05,measured
+Yamaha grand (RWC),44,G#2,9.38e-05,0.000104,measured
+Yamaha grand (RWC),45,A2,0.000102,0.000108,measured
+Yamaha grand (RWC),46,A#2,0.000111,0.000114,measured
+Yamaha grand (RWC),47,B2,0.000162,0.00012,measured
+Yamaha grand (RWC),48,C3,0.000154,0.000128,measured
+Yamaha grand (RWC),49,C#3,0.000148,0.000136,measured
+Yamaha grand (RWC),50,D3,0.000146,0.000146,measured
+Yamaha grand (RWC),51,D#3,0.000142,0.000157,measured
+Yamaha grand (RWC),52,E3,0.000141,0.000169,measured
+Yamaha grand (RWC),53,F3,0.000153,0.000183,measured
+Yamaha grand (RWC),54,F#3,0.000171,0.000199,measured
+Yamaha grand (RWC),55,G3,0.000194,0.000216,measured
+Yamaha grand (RWC),56,G#3,0.000219,0.000235,measured
+Yamaha grand (RWC),57,A3,0.000254,0.000256,measured
+Yamaha grand (RWC),58,A#3,0.000289,0.00028,measured
+Yamaha grand (RWC),59,B3,0.000316,0.000306,measured
+Yamaha grand (RWC),60,C4,0.000352,0.000335,measured
+Yamaha grand (RWC),61,C#4,0.000367,0.000366,measured
+Yamaha grand (RWC),62,D4,0.000394,0.000401,measured
+Yamaha grand (RWC),63,D#4,0.000448,0.00044,measured
+Yamaha grand (RWC),64,E4,0.000472,0.000482,measured
+Yamaha grand (RWC),65,F4,0.000538,0.000529,measured
+Yamaha grand (RWC),66,F#4,0.000585,0.00058,measured
+Yamaha grand (RWC),67,G4,0.000666,0.000637,measured
+Yamaha grand (RWC),68,G#4,0.000736,0.000699,measured
+Yamaha grand (RWC),69,A4,0.00075,0.000768,measured
+Yamaha grand (RWC),70,A#4,0.000854,0.000843,measured
+Yamaha grand (RWC),71,B4,0.000894,0.000926,measured
+Yamaha grand (RWC),72,C5,0.000991,0.00102,measured
+Yamaha grand (RWC),73,C#5,0.00105,0.00112,measured
+Yamaha grand (RWC),74,D5,0.00108,0.00123,measured
+Yamaha grand (RWC),75,D#5,0.0015,0.00135,measured
+Yamaha grand (RWC),76,E5,0.00155,0.00148,measured
+Yamaha grand (RWC),77,F5,0.00163,0.00163,measured
+Yamaha grand (RWC),78,F#5,0.0017,0.00179,measured
+Yamaha grand (RWC),79,G5,0.00199,0.00197,measured
+Yamaha grand (RWC),80,G#5,0.00213,0.00216,measured
+Yamaha grand (RWC),81,A5,0.00264,0.00238,measured
+Yamaha grand (RWC),82,A#5,0.00274,0.00261,measured
+Yamaha grand (RWC),83,B5,0.00294,0.00287,measured
+Yamaha grand (RWC),84,C6,0.00341,0.00315,measured
+Yamaha grand (RWC),85,C#6,0.00364,0.00346,measured
+Yamaha grand (RWC),86,D6,0.00437,0.00381,measured
+Yamaha grand (RWC),87,D#6,0.00459,0.00418,measured
+Yamaha grand (RWC),88,E6,0.00483,0.0046,measured
+Yamaha grand (RWC),89,F6,0.00555,0.00505,measured
+Yamaha grand (RWC),90,F#6,,0.00555,not measured or doubtful
+Yamaha grand (RWC),91,G6,,0.0061,not measured or doubtful
+Yamaha grand (RWC),92,G#6,,0.00671,not measured or doubtful
+Yamaha grand (RWC),93,A6,,0.00737,not measured or doubtful
+Yamaha grand (RWC),94,A#6,,0.0081,not measured or doubtful
+Yamaha grand (RWC),95,B6,,0.00891,not measured or doubtful
+Yamaha grand (RWC),96,C7,,0.00979,not measured or doubtful
+Yamaha grand (RWC),97,C#7,,0.0108,not measured or doubtful
+Yamaha grand (RWC),98,D7,,0.0118,not measured or doubtful
+Yamaha grand (RWC),99,D#7,,0.013,not measured or doubtful
+Yamaha grand (RWC),100,E7,,0.0143,not measured or doubtful
+Yamaha grand (RWC),101,F7,,0.0157,not measured or doubtful
+Yamaha grand (RWC),102,F#7,,0.0173,not measured or doubtful
+Yamaha grand (RWC),103,G7,,0.019,not measured or doubtful
+Yamaha grand (RWC),104,G#7,,0.0208,not measured or doubtful
+Yamaha grand (RWC),105,A7,,0.0229,not measured or doubtful
+Yamaha grand (RWC),106,A#7,,0.0252,not measured or doubtful
+Yamaha grand (RWC),107,B7,,0.0277,not measured or doubtful
+Yamaha grand (RWC),108,C8,,0.0304,not measured or doubtful

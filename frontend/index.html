@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- A file too, for Google, which doesn't take a data address. -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <!-- The Z of public/icon.svg, cropped so that its edges fall on whole pixels at 16 and 32 px. -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='32 32 448 448'%3E%3Crect x='32' y='32' width='448' height='448' rx='84' fill='%232035bb'/%3E%3Cpath fill='%23fff' d='M116 116H396V158A291.67 291.67 0 0 1 180 354H396V396H116V354A291.67 291.67 0 0 1 332 158H116Z'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Zweving: free online piano tuner</title>
+    <meta name="description" content="A free, open-source piano tuner that runs in your browser. It records your piano, calculates a tuning curve and shows which way to turn each pin." />
+    <!-- How a link to the app looks where it is shared. No og:url and no canonical here: this file is every page of the
+         app. The home page's canonical address is a header (docker/nginx.conf). -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Zweving" />
+    <meta property="og:title" content="Zweving: free online piano tuner" />
+    <meta property="og:description" content="A free, open-source piano tuner that runs in your browser." />
+    <meta property="og:image" content="https://zweving.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The blue Z of Zweving, with the words: free online piano tuner" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zweving: free online piano tuner" />
+    <meta name="twitter:description" content="A free, open-source piano tuner that runs in your browser." />
+    <meta name="twitter:image" content="https://zweving.com/og.png" />
+    <!-- On the home screen: full screen, without the browser's bars. No service worker, so no old version stays behind. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- "default": the page starts below the status bar. "black-translucent" lays it under the clock, with a blur on iOS 26. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <!-- --color-page of both themes, until followTheme.ts sets the chosen one. -->
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)" />
+    <!-- The theme before the first paint: the rule of src/shared/followTheme.ts, which takes over once the app runs. -->
+    <script>
+      (function () {
+        var choice;
+        try { choice = JSON.parse(localStorage.getItem('pianotuner.settings') || '{}').theme; } catch (e) { /* defaults */ }
+        if (choice !== 'light' && choice !== 'dark') choice = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = choice;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

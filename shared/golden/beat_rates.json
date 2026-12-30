@@ -1,0 +1,307 @@
+{
+ "format_version": 1,
+ "partial_pairs": [
+  [
+   2,
+   1
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   6,
+   5
+  ]
+ ],
+ "cases": [
+  {
+   "midi": 69,
+   "f0_lower_hz": 440.0,
+   "lower_cents": 0.0,
+   "B_lower": 0.001,
+   "B_upper": null,
+   "upper_target_cents": 0.0,
+   "rows": [
+    {
+     "interval": "Octave",
+     "ratio": "2:1",
+     "upper_midi": 81,
+     "beat_hz": 1.3184
+    },
+    {
+     "interval": "Fifth",
+     "ratio": "3:2",
+     "upper_midi": 76,
+     "beat_hz": 4.7821
+    },
+    {
+     "interval": "Fourth",
+     "ratio": "4:3",
+     "upper_midi": 74,
+     "beat_hz": 4.1243
+    },
+    {
+     "interval": "Major Third",
+     "ratio": "5:4",
+     "upper_midi": 73,
+     "beat_hz": 7.8001
+    },
+    {
+     "interval": "Minor Third",
+     "ratio": "6:5",
+     "upper_midi": 72,
+     "beat_hz": 38.3429
+    }
+   ]
+  },
+  {
+   "midi": 69,
+   "f0_lower_hz": 440.0,
+   "lower_cents": 0.0,
+   "B_lower": 0.001,
+   "B_upper": 0.0014,
+   "upper_target_cents": 3.0,
+   "rows": [
+    {
+     "interval": "Octave",
+     "ratio": "2:1",
+     "upper_midi": 81,
+     "beat_hz": 0.3849
+    },
+    {
+     "interval": "Fifth",
+     "ratio": "3:2",
+     "upper_midi": 76,
+     "beat_hz": 1.4366
+    },
+    {
+     "interval": "Fourth",
+     "ratio": "4:3",
+     "upper_midi": 74,
+     "beat_hz": 2.1054
+    },
+    {
+     "interval": "Major Third",
+     "ratio": "5:4",
+     "upper_midi": 73,
+     "beat_hz": 18.7176
+    },
+    {
+     "interval": "Minor Third",
+     "ratio": "6:5",
+     "upper_midi": 72,
+     "beat_hz": 20.8372
+    }
+   ]
+  },
+  {
+   "midi": 45,
+   "f0_lower_hz": 109.68277,
+   "lower_cents": -5.0,
+   "B_lower": 0.002,
+   "B_upper": null,
+   "upper_target_cents": -2.0,
+   "rows": [
+    {
+     "interval": "Octave",
+     "ratio": "2:1",
+     "upper_midi": 57,
+     "beat_hz": 0.2756
+    },
+    {
+     "interval": "Fifth",
+     "ratio": "3:2",
+     "upper_midi": 52,
+     "beat_hz": 1.4352
+    },
+    {
+     "interval": "Fourth",
+     "ratio": "4:3",
+     "upper_midi": 50,
+     "beat_hz": 1.7647
+    },
+    {
+     "interval": "Major Third",
+     "ratio": "5:4",
+     "upper_midi": 49,
+     "beat_hz": 0.5581
+    },
+    {
+     "interval": "Minor Third",
+     "ratio": "6:5",
+     "upper_midi": 48,
+     "beat_hz": 11.9341
+    }
+   ]
+  },
+  {
+   "midi": 33,
+   "f0_lower_hz": 54.74643,
+   "lower_cents": -8.0,
+   "B_lower": 0.003,
+   "B_upper": 0.0024,
+   "upper_target_cents": -12.0,
+   "rows": [
+    {
+     "interval": "Octave",
+     "ratio": "2:1",
+     "upper_midi": 45,
+     "beat_hz": 0.7767
+    },
+    {
+     "interval": "Fifth",
+     "ratio": "3:2",
+     "upper_midi": 40,
+     "beat_hz": 1.9827
+    },
+    {
+     "interval": "Fourth",
+     "ratio": "4:3",
+     "upper_midi": 38,
+     "beat_hz": 3.1029
+    },
+    {
+     "interval": "Major Third",
+     "ratio": "5:4",
+     "upper_midi": 37,
+     "beat_hz": 3.3082
+    },
+    {
+     "interval": "Minor Third",
+     "ratio": "6:5",
+     "upper_midi": 36,
+     "beat_hz": 11.3875
+    }
+   ]
+  },
+  {
+   "midi": 57,
+   "f0_lower_hz": 220.0,
+   "lower_cents": 0.0,
+   "B_lower": 0.0006,
+   "B_upper": null,
+   "upper_target_cents": 0.0,
+   "rows": [
+    {
+     "interval": "Octave",
+     "ratio": "2:1",
+     "upper_midi": 69,
+     "beat_hz": 0.3957
+    },
+    {
+     "interval": "Fifth",
+     "ratio": "3:2",
+     "upper_midi": 64,
+     "beat_hz": 1.7339
+    },
+    {
+     "interval": "Fourth",
+     "ratio": "4:3",
+     "upper_midi": 62,
+     "beat_hz": 0.8441
+    },
+    {
+     "interval": "Major Third",
+     "ratio": "5:4",
+     "upper_midi": 61,
+     "beat_hz": 5.8204
+    },
+    {
+     "interval": "Minor Third",
+     "ratio": "6:5",
+     "upper_midi": 60,
+     "beat_hz": 16.2776
+    }
+   ]
+  },
+  {
+   "midi": 81,
+   "f0_lower_hz": 881.0172,
+   "lower_cents": 2.0,
+   "B_lower": 0.002,
+   "B_upper": 0.0025,
+   "upper_target_cents": 5.0,
+   "rows": [
+    {
+     "interval": "Octave",
+     "ratio": "2:1",
+     "upper_midi": 93,
+     "beat_hz": 1.7731
+    },
+    {
+     "interval": "Fifth",
+     "ratio": "3:2",
+     "upper_midi": 88,
+     "beat_hz": 8.8952
+    },
+    {
+     "interval": "Fourth",
+     "ratio": "4:3",
+     "upper_midi": 86,
+     "beat_hz": 6.3021
+    },
+    {
+     "interval": "Major Third",
+     "ratio": "5:4",
+     "upper_midi": 85,
+     "beat_hz": 21.962
+    },
+    {
+     "interval": "Minor Third",
+     "ratio": "6:5",
+     "upper_midi": 84,
+     "beat_hz": 63.9467
+    }
+   ]
+  },
+  {
+   "midi": 93,
+   "f0_lower_hz": 1766.11028,
+   "lower_cents": 6.0,
+   "B_lower": 0.0035,
+   "B_upper": null,
+   "upper_target_cents": 10.0,
+   "rows": [
+    {
+     "interval": "Octave",
+     "ratio": "2:1",
+     "upper_midi": 105,
+     "beat_hz": 10.2787
+    },
+    {
+     "interval": "Fifth",
+     "ratio": "3:2",
+     "upper_midi": 100,
+     "beat_hz": 39.5363
+    },
+    {
+     "interval": "Fourth",
+     "ratio": "4:3",
+     "upper_midi": 98,
+     "beat_hz": 59.9856
+    },
+    {
+     "interval": "Major Third",
+     "ratio": "5:4",
+     "upper_midi": 97,
+     "beat_hz": 41.1691
+    },
+    {
+     "interval": "Minor Third",
+     "ratio": "6:5",
+     "upper_midi": 96,
+     "beat_hz": 267.9637
+    }
+   ]
+  }
+ ]
+}
